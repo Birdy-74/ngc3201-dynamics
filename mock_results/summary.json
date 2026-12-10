@@ -1,0 +1,101 @@
+{
+  "stars": 1200,
+  "seed": 2026,
+  "power": 9,
+  "quadrature_seed": 701,
+  "resolution": 96,
+  "true_alpha": 0.375,
+  "measured_rv": {
+    "null": 93,
+    "bh_injected": 91,
+    "dark_injected": 92
+  },
+  "solar_masses": 100000.0,
+  "centre_shift_b": 0.06,
+  "bh": {
+    "null": {
+      "best_fraction": 0.002,
+      "best_alpha": 0.75,
+      "fraction_central95": [
+        0.0005256224509070245,
+        0.01072328263093021
+      ],
+      "fraction_median": 0.00347379669173917,
+      "fraction_upper95": 0.009318983016297916,
+      "alpha_central95": [
+        0.300060512816523,
+        0.8654801688675814
+      ],
+      "twice_delta_loglike_vs_no_extra_mass": 4.2108407929117675
+    },
+    "bh_injected": {
+      "best_fraction": 0.015,
+      "best_alpha": 0.25,
+      "fraction_central95": [
+        0.006901930261934892,
+        0.029332844520214618
+      ],
+      "fraction_median": 0.017423332213720638,
+      "fraction_upper95": 0.027286702828007478,
+      "alpha_central95": [
+        -0.2957230823300581,
+        0.597741859733549
+      ],
+      "twice_delta_loglike_vs_no_extra_mass": 10.429982398592983
+    },
+    "shifted_centre": {
+      "best_fraction": 0.001,
+      "best_alpha": 0.75,
+      "fraction_central95": [
+        0.0001712037793126999,
+        0.008907633440168225
+      ],
+      "fraction_median": 0.002638237392318342,
+      "fraction_upper95": 0.007665784788350818,
+      "alpha_central95": [
+        0.3061419782566857,
+        0.8657861181259443
+      ],
+      "twice_delta_loglike_vs_no_extra_mass": 0.7655331215246406
+    }
+  },
+  "dark": {
+    "null": {
+      "best_fraction": 0.0,
+      "best_alpha": 0.75,
+      "fraction_central95": [
+        0.0016166353214682636,
+        0.14538177711637554
+      ],
+      "fraction_median": 0.03899963872600738,
+      "fraction_upper95": 0.1254930207842229,
+      "alpha_central95": [
+        0.3226844276706858,
+        0.8669572787335176
+      ],
+      "twice_delta_loglike_vs_no_extra_mass": 0.0
+    },
+    "dark_injected": {
+      "best_fraction": 0.35,
+      "best_alpha": 0.375,
+      "fraction_central95": [
+        0.23457200658310232,
+        0.4250413349260165
+      ],
+      "fraction_median": 0.33562586649765663,
+      "fraction_upper95": 0.410918742345675,
+      "alpha_central95": [
+        -0.184154399700351,
+        0.7698475139400653
+      ],
+      "twice_delta_loglike_vs_no_extra_mass": 36.55928461542862
+    }
+  },
+  "alpha_at_zero_mass": {
+    "best": 0.75,
+    "central95": [
+      0.3022910603148022,
+      0.8655228674278783
+    ]
+  }
+}

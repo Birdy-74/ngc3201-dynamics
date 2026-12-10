@@ -1,0 +1,276 @@
+{
+  "counts": {
+    "standard": {
+      "pm": 12431,
+      "rv": 494,
+      "inside_10arcsec": 22
+    },
+    "secure_only": {
+      "pm": 12311,
+      "rv": 494,
+      "inside_10arcsec": 18
+    },
+    "bright_only": {
+      "pm": 3384,
+      "rv": 494,
+      "inside_10arcsec": 6
+    },
+    "bright_secure": {
+      "pm": 3354,
+      "rv": 494,
+      "inside_10arcsec": 6
+    },
+    "rv_matched": {
+      "pm": 494,
+      "rv": 494,
+      "inside_10arcsec": 2
+    },
+    "pm_error_floor": {
+      "pm": 12431,
+      "rv": 494,
+      "inside_10arcsec": 22
+    },
+    "shifted_8arcsec": {
+      "pm": 12431,
+      "rv": 494,
+      "inside_10arcsec": 18
+    }
+  },
+  "best_grid_models": {
+    "standard": {
+      "baseline": {
+        "family": "baseline",
+        "fraction": 0.0,
+        "alpha": 0.5,
+        "stellar_msun": 173961.21008783608,
+        "scale_pc": 5.17,
+        "Q": 106.03289140831679,
+        "bins": 29
+      },
+      "bh": {
+        "family": "bh",
+        "fraction": 0.02,
+        "alpha": 0.5,
+        "stellar_msun": 162295.45625667294,
+        "scale_pc": 5.17,
+        "Q": 85.60153075956369,
+        "bins": 29
+      },
+      "dark": {
+        "family": "dark",
+        "fraction": 0.05,
+        "alpha": 0.5,
+        "stellar_msun": 171059.10718235857,
+        "scale_pc": 5.17,
+        "Q": 105.79244711328215,
+        "bins": 29
+      }
+    },
+    "secure_only": {
+      "baseline": {
+        "family": "baseline",
+        "fraction": 0.0,
+        "alpha": 0.5,
+        "stellar_msun": 172769.52723872286,
+        "scale_pc": 5.17,
+        "Q": 105.95096202637292,
+        "bins": 29
+      },
+      "bh": {
+        "family": "bh",
+        "fraction": 0.02,
+        "alpha": 0.5,
+        "stellar_msun": 161234.34500846145,
+        "scale_pc": 5.17,
+        "Q": 87.69235828116703,
+        "bins": 29
+      },
+      "dark": {
+        "family": "dark",
+        "fraction": 0.05,
+        "alpha": 0.5,
+        "stellar_msun": 169886.7539883519,
+        "scale_pc": 5.17,
+        "Q": 104.96987721651605,
+        "bins": 29
+      }
+    },
+    "bright_only": {
+      "baseline": {
+        "family": "baseline",
+        "fraction": 0.0,
+        "alpha": 0.25,
+        "stellar_msun": 151119.17722918544,
+        "scale_pc": 5.17,
+        "Q": 78.32332451579477,
+        "bins": 29
+      },
+      "bh": {
+        "family": "baseline",
+        "fraction": 0.0,
+        "alpha": 0.25,
+        "stellar_msun": 151119.17722918544,
+        "scale_pc": 5.17,
+        "Q": 78.32332451579477,
+        "bins": 29
+      },
+      "dark": {
+        "family": "dark",
+        "fraction": 0.3,
+        "alpha": 0.5,
+        "stellar_msun": 133416.08299320046,
+        "scale_pc": 5.17,
+        "Q": 38.68168305581515,
+        "bins": 29
+      }
+    },
+    "bright_secure": {
+      "baseline": {
+        "family": "baseline",
+        "fraction": 0.0,
+        "alpha": 0.25,
+        "stellar_msun": 150263.24801096602,
+        "scale_pc": 5.17,
+        "Q": 81.01564492611283,
+        "bins": 29
+      },
+      "bh": {
+        "family": "baseline",
+        "fraction": 0.0,
+        "alpha": 0.25,
+        "stellar_msun": 150263.24801096602,
+        "scale_pc": 5.17,
+        "Q": 81.01564492611283,
+        "bins": 29
+      },
+      "dark": {
+        "family": "dark",
+        "fraction": 0.3,
+        "alpha": 0.5,
+        "stellar_msun": 132694.93879518166,
+        "scale_pc": 5.17,
+        "Q": 39.056820761998054,
+        "bins": 29
+      }
+    },
+    "rv_matched": {
+      "baseline": {
+        "family": "baseline",
+        "fraction": 0.0,
+        "alpha": 0.25,
+        "stellar_msun": 124717.52921644508,
+        "scale_pc": 5.17,
+        "Q": 39.538315895199126,
+        "bins": 27
+      },
+      "bh": {
+        "family": "baseline",
+        "fraction": 0.0,
+        "alpha": 0.25,
+        "stellar_msun": 124717.52921644508,
+        "scale_pc": 5.17,
+        "Q": 39.538315895199126,
+        "bins": 27
+      },
+      "dark": {
+        "family": "dark",
+        "fraction": 0.4,
+        "alpha": 0.875,
+        "stellar_msun": 106282.93209586901,
+        "scale_pc": 5.17,
+        "Q": 27.700314185419117,
+        "bins": 27
+      }
+    },
+    "pm_error_floor": {
+      "baseline": {
+        "family": "baseline",
+        "fraction": 0.0,
+        "alpha": 0.75,
+        "stellar_msun": 168733.5575561612,
+        "scale_pc": 5.17,
+        "Q": 102.69845408150518,
+        "bins": 29
+      },
+      "bh": {
+        "family": "bh",
+        "fraction": 0.02,
+        "alpha": 0.5,
+        "stellar_msun": 156018.14256668728,
+        "scale_pc": 5.17,
+        "Q": 72.13375614586,
+        "bins": 29
+      },
+      "dark": {
+        "family": "baseline",
+        "fraction": 0.0,
+        "alpha": 0.75,
+        "stellar_msun": 168733.5575561612,
+        "scale_pc": 5.17,
+        "Q": 102.69845408150518,
+        "bins": 29
+      }
+    },
+    "shifted_8arcsec": {
+      "baseline": {
+        "family": "baseline",
+        "fraction": 0.0,
+        "alpha": 0.5,
+        "stellar_msun": 173842.32369829813,
+        "scale_pc": 5.17,
+        "Q": 113.4510269233843,
+        "bins": 29
+      },
+      "bh": {
+        "family": "bh",
+        "fraction": 0.02,
+        "alpha": 0.5,
+        "stellar_msun": 162251.35258536678,
+        "scale_pc": 5.17,
+        "Q": 99.97999151943498,
+        "bins": 29
+      },
+      "dark": {
+        "family": "dark",
+        "fraction": 0.05,
+        "alpha": 0.5,
+        "stellar_msun": 170938.94048322857,
+        "scale_pc": 5.17,
+        "Q": 112.83611117077032,
+        "bins": 29
+      }
+    },
+    "free_stellar_scale": {
+      "baseline": {
+        "family": "baseline",
+        "fraction": 0.0,
+        "alpha": 0.5,
+        "stellar_msun": 166697.9254272733,
+        "scale_pc": 4.6530000000000005,
+        "Q": 97.19844942005027,
+        "bins": 29
+      },
+      "bh": {
+        "family": "bh",
+        "fraction": 0.035,
+        "alpha": 0.5,
+        "stellar_msun": 170689.80485454816,
+        "scale_pc": 6.721,
+        "Q": 82.29339860544383,
+        "bins": 29
+      },
+      "dark": {
+        "family": "dark",
+        "fraction": 0.3,
+        "alpha": 0.5,
+        "stellar_msun": 119424.48385754363,
+        "scale_pc": 3.102,
+        "Q": 63.290520170770996,
+        "bins": 29
+      }
+    }
+  },
+  "projected_half_light_pc": 5.17,
+  "distance_kpc": 4.74,
+  "outermost_radius_in_half_light_radii": 5.6005826547916415
+}

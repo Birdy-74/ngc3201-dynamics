@@ -1,0 +1,558 @@
+{
+  "confirmed": {
+    "bright_0.50": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 160000.0,
+        "alpha": 0.29,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.0,
+        "stellar_mass": 160000.0,
+        "alpha": 0.29,
+        "delta_loglike": 0.0,
+        "bh_mass": 0.0
+      },
+      "dark": {
+        "fraction": 0.3,
+        "stellar_mass": 138500.0,
+        "alpha": 0.5,
+        "delta_loglike": 24.192974443089042,
+        "bh_mass": null
+      }
+    },
+    "bright_0.90": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 160000.0,
+        "alpha": 0.29,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.0,
+        "stellar_mass": 160000.0,
+        "alpha": 0.29,
+        "delta_loglike": 0.0,
+        "bh_mass": 0.0
+      },
+      "dark": {
+        "fraction": 0.3,
+        "stellar_mass": 138000.0,
+        "alpha": 0.5,
+        "delta_loglike": 24.390176723441982,
+        "bh_mass": null
+      }
+    },
+    "bright_0.99": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 159000.0,
+        "alpha": 0.28,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.0,
+        "stellar_mass": 159000.0,
+        "alpha": 0.28,
+        "delta_loglike": 0.0,
+        "bh_mass": 0.0
+      },
+      "dark": {
+        "fraction": 0.3,
+        "stellar_mass": 137500.0,
+        "alpha": 0.48,
+        "delta_loglike": 25.26771727078085,
+        "bh_mass": null
+      }
+    },
+    "faint_0.50": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 194000.0,
+        "alpha": 0.77,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.035,
+        "stellar_mass": 171500.0,
+        "alpha": 0.62,
+        "delta_loglike": 19.449426337785553,
+        "bh_mass": 6002.500000000001
+      },
+      "dark": {
+        "fraction": 0.0,
+        "stellar_mass": 194000.0,
+        "alpha": 0.77,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      }
+    },
+    "faint_0.90": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 193000.0,
+        "alpha": 0.76,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.035,
+        "stellar_mass": 170500.0,
+        "alpha": 0.61,
+        "delta_loglike": 17.105193949122622,
+        "bh_mass": 5967.500000000001
+      },
+      "dark": {
+        "fraction": 0.0,
+        "stellar_mass": 193000.0,
+        "alpha": 0.76,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      }
+    },
+    "faint_0.99": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 192000.0,
+        "alpha": 0.76,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.035,
+        "stellar_mass": 169500.0,
+        "alpha": 0.61,
+        "delta_loglike": 17.02041072287102,
+        "bh_mass": 5932.500000000001
+      },
+      "dark": {
+        "fraction": 0.0,
+        "stellar_mass": 192000.0,
+        "alpha": 0.76,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      }
+    },
+    "bright_outliers005": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 160000.0,
+        "alpha": 0.29,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.0,
+        "stellar_mass": 160000.0,
+        "alpha": 0.29,
+        "delta_loglike": 0.0,
+        "bh_mass": 0.0
+      },
+      "dark": {
+        "fraction": 0.3,
+        "stellar_mass": 138500.0,
+        "alpha": 0.5,
+        "delta_loglike": 24.992860699963785,
+        "bh_mass": null
+      }
+    },
+    "bright_outliers05": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 159000.0,
+        "alpha": 0.28,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.0,
+        "stellar_mass": 159000.0,
+        "alpha": 0.28,
+        "delta_loglike": 0.0,
+        "bh_mass": 0.0
+      },
+      "dark": {
+        "fraction": 0.3,
+        "stellar_mass": 137500.0,
+        "alpha": 0.48,
+        "delta_loglike": 23.977069855496666,
+        "bh_mass": null
+      }
+    },
+    "bright_inner12": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 159000.0,
+        "alpha": 0.28,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.0,
+        "stellar_mass": 159000.0,
+        "alpha": 0.28,
+        "delta_loglike": 0.0,
+        "bh_mass": 0.0
+      },
+      "dark": {
+        "fraction": 0.35,
+        "stellar_mass": 134000.0,
+        "alpha": 0.55,
+        "delta_loglike": 16.194891656843538,
+        "bh_mass": null
+      }
+    },
+    "faint_outliers005": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 194000.0,
+        "alpha": 0.77,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.035,
+        "stellar_mass": 171500.0,
+        "alpha": 0.62,
+        "delta_loglike": 20.77994610677706,
+        "bh_mass": 6002.500000000001
+      },
+      "dark": {
+        "fraction": 0.0,
+        "stellar_mass": 194000.0,
+        "alpha": 0.77,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      }
+    },
+    "faint_outliers05": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 190000.0,
+        "alpha": 0.75,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.035,
+        "stellar_mass": 169500.0,
+        "alpha": 0.61,
+        "delta_loglike": 13.549149629987369,
+        "bh_mass": 5932.500000000001
+      },
+      "dark": {
+        "fraction": 0.0,
+        "stellar_mass": 190000.0,
+        "alpha": 0.75,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      }
+    },
+    "faint_inner12": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 193000.0,
+        "alpha": 0.76,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.035,
+        "stellar_mass": 170500.0,
+        "alpha": 0.61,
+        "delta_loglike": 17.105193949122622,
+        "bh_mass": 5967.500000000001
+      },
+      "dark": {
+        "fraction": 0.0,
+        "stellar_mass": 193000.0,
+        "alpha": 0.76,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      }
+    }
+  },
+  "independent_repeat": {
+    "bright_0.50": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 160000.0,
+        "alpha": 0.29,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.0,
+        "stellar_mass": 160000.0,
+        "alpha": 0.29,
+        "delta_loglike": 0.0,
+        "bh_mass": 0.0
+      },
+      "dark": {
+        "fraction": 0.3,
+        "stellar_mass": 138000.0,
+        "alpha": 0.5,
+        "delta_loglike": 23.971134905616054,
+        "bh_mass": null
+      }
+    },
+    "bright_0.90": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 160000.0,
+        "alpha": 0.29,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.0,
+        "stellar_mass": 160000.0,
+        "alpha": 0.29,
+        "delta_loglike": 0.0,
+        "bh_mass": 0.0
+      },
+      "dark": {
+        "fraction": 0.3,
+        "stellar_mass": 138000.0,
+        "alpha": 0.5,
+        "delta_loglike": 24.163095979751233,
+        "bh_mass": null
+      }
+    },
+    "bright_0.99": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 159000.0,
+        "alpha": 0.28,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.0,
+        "stellar_mass": 159000.0,
+        "alpha": 0.28,
+        "delta_loglike": 0.0,
+        "bh_mass": 0.0
+      },
+      "dark": {
+        "fraction": 0.3,
+        "stellar_mass": 137500.0,
+        "alpha": 0.48,
+        "delta_loglike": 25.082899643402925,
+        "bh_mass": null
+      }
+    },
+    "faint_0.50": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 194000.0,
+        "alpha": 0.77,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.035,
+        "stellar_mass": 171500.0,
+        "alpha": 0.62,
+        "delta_loglike": 19.351270454200858,
+        "bh_mass": 6002.500000000001
+      },
+      "dark": {
+        "fraction": 0.0,
+        "stellar_mass": 194000.0,
+        "alpha": 0.77,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      }
+    },
+    "faint_0.90": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 193000.0,
+        "alpha": 0.76,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.035,
+        "stellar_mass": 170500.0,
+        "alpha": 0.61,
+        "delta_loglike": 17.003012029796082,
+        "bh_mass": 5967.500000000001
+      },
+      "dark": {
+        "fraction": 0.0,
+        "stellar_mass": 193000.0,
+        "alpha": 0.76,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      }
+    },
+    "faint_0.99": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 192000.0,
+        "alpha": 0.76,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.035,
+        "stellar_mass": 169500.0,
+        "alpha": 0.61,
+        "delta_loglike": 16.934637584556185,
+        "bh_mass": 5932.500000000001
+      },
+      "dark": {
+        "fraction": 0.0,
+        "stellar_mass": 192000.0,
+        "alpha": 0.76,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      }
+    },
+    "bright_outliers005": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 160000.0,
+        "alpha": 0.29,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.0,
+        "stellar_mass": 160000.0,
+        "alpha": 0.29,
+        "delta_loglike": 0.0,
+        "bh_mass": 0.0
+      },
+      "dark": {
+        "fraction": 0.3,
+        "stellar_mass": 138500.0,
+        "alpha": 0.5,
+        "delta_loglike": 24.614047943003243,
+        "bh_mass": null
+      }
+    },
+    "bright_outliers05": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 159000.0,
+        "alpha": 0.28,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.0,
+        "stellar_mass": 159000.0,
+        "alpha": 0.28,
+        "delta_loglike": 0.0,
+        "bh_mass": 0.0
+      },
+      "dark": {
+        "fraction": 0.3,
+        "stellar_mass": 137500.0,
+        "alpha": 0.48,
+        "delta_loglike": 23.847578379602055,
+        "bh_mass": null
+      }
+    },
+    "bright_inner12": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 159000.0,
+        "alpha": 0.28,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.0,
+        "stellar_mass": 159000.0,
+        "alpha": 0.28,
+        "delta_loglike": 0.0,
+        "bh_mass": 0.0
+      },
+      "dark": {
+        "fraction": 0.35,
+        "stellar_mass": 134000.0,
+        "alpha": 0.55,
+        "delta_loglike": 15.961540507440077,
+        "bh_mass": null
+      }
+    },
+    "faint_outliers005": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 194000.0,
+        "alpha": 0.77,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.035,
+        "stellar_mass": 171500.0,
+        "alpha": 0.62,
+        "delta_loglike": 20.741865648400562,
+        "bh_mass": 6002.500000000001
+      },
+      "dark": {
+        "fraction": 0.0,
+        "stellar_mass": 194000.0,
+        "alpha": 0.77,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      }
+    },
+    "faint_outliers05": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 190000.0,
+        "alpha": 0.75,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.035,
+        "stellar_mass": 169500.0,
+        "alpha": 0.61,
+        "delta_loglike": 13.437330338674656,
+        "bh_mass": 5932.500000000001
+      },
+      "dark": {
+        "fraction": 0.0,
+        "stellar_mass": 190000.0,
+        "alpha": 0.75,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      }
+    },
+    "faint_inner12": {
+      "stars": {
+        "fraction": 0.0,
+        "stellar_mass": 193000.0,
+        "alpha": 0.76,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      },
+      "bh": {
+        "fraction": 0.035,
+        "stellar_mass": 170500.0,
+        "alpha": 0.61,
+        "delta_loglike": 17.003012029796082,
+        "bh_mass": 5967.500000000001
+      },
+      "dark": {
+        "fraction": 0.0,
+        "stellar_mass": 193000.0,
+        "alpha": 0.76,
+        "delta_loglike": 0.0,
+        "bh_mass": null
+      }
+    }
+  }
+}

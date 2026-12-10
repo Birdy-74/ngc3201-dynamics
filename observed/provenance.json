@@ -1,0 +1,65 @@
+{
+  "archive": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "release": "Gaia DR4",
+  "utc": "2026-12-10T05:38:39.714878+00:00",
+  "cluster": "NGC 3201",
+  "pointing_deg": [
+    154.4034,
+    -46.4125
+  ],
+  "radius_deg": 0.2,
+  "g_max": 19.5,
+  "annulus_outer_deg": 0.35,
+  "annulus_g_max": 18.0,
+  "field": {
+    "rows": 20010,
+    "sha256_uncompressed": "d6e2a103cd7d3766bcd6fe40f8ac5ddd929a8cbcbca247fb5e6f17a540a03e75"
+  },
+  "outer_field": {
+    "rows": 3920,
+    "sha256_uncompressed": "e2cbbb02c9b1879883645ccc719137bed7b06a6ecf383ef1ed101ddbb781bf22"
+  },
+  "neighbours": {
+    "rows": 90068,
+    "parts": {
+      "matches_615443_615445": {
+        "rows": 10916,
+        "sha256_uncompressed": "d7942f019639c9ebbe4375d8a25627ef9278b1d7fbaec0a0aeb03ef5e3c67f33"
+      },
+      "matches_615446_615448": {
+        "rows": 17049,
+        "sha256_uncompressed": "a9be77026aab2705a951d819ff6848238db08d1131dd0f11d067afd5cac46158"
+      },
+      "matches_615449_615451": {
+        "rows": 13265,
+        "sha256_uncompressed": "71f4ab83ffc6a1191dd16896ee6a2ec0f2056978017bea5c307b6318313fbd46"
+      },
+      "matches_615452_615454": {
+        "rows": 35684,
+        "sha256_uncompressed": "b0242e8b9995777b183a042835ca9ebc1713fb064e3088e9f58067c2bf51b5c8"
+      },
+      "matches_615455_615455": {
+        "rows": 3465,
+        "sha256_uncompressed": "2597b8edab9eebc0599bf9a1edf85ee342aaa6888a7de38a9890bd0afbcbb4fc"
+      },
+      "matches_615488_615488": {
+        "rows": 3228,
+        "sha256_uncompressed": "ac391fceec038e50419589e31bba2083c9fbcc18ac661196e7362b43ded1941f"
+      },
+      "matches_615490_615490": {
+        "rows": 3322,
+        "sha256_uncompressed": "484564063922ebbf60d8c9dd05dd401a1217bf68dc69186920e6bf135ba062ca"
+      },
+      "matches_615496_615496": {
+        "rows": 3139,
+        "sha256_uncompressed": "9916742b85e1035e27c8faf81d4354d600495349264d202a2430bf9cc41d6efe"
+      }
+    },
+    "sha256_uncompressed": "bac0ef6b84938b8f0d3c51060d7e4dc67f56b010ad554c95e6347c234677bc8e"
+  },
+  "membership": {
+    "url": "https://zenodo.org/records/4891252/files/clusters.zip?download=1",
+    "member": "catalogues/NGC_3201.txt",
+    "sha256": "509b005f18e616e77f2ef60374f144d70a09f45600c17dac8cd90ac212ba4ebc"
+  }
+}

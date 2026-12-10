@@ -1,0 +1,16 @@
+{
+  "probable_pairs_in_tiles": 90068,
+  "unique_pairs_in_tiles": 90064,
+  "field_stars": 23930,
+  "field_with_published_probability": 22300,
+  "changed_ids_with_published_probability": 1153,
+  "exported_ge_50pct_valid_pm": 14620,
+  "exported_with_rv": 532,
+  "bulk_pmra_pmdec_rv": [
+    8.341641018831938,
+    -1.972091055909879,
+    495.07983
+  ],
+  "distance_kpc": 4.74,
+  "plummer_scale_pc": 5.17
+}

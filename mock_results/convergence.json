@@ -1,0 +1,54 @@
+{
+  "stars": 1200,
+  "seed": 2026,
+  "power": 10,
+  "quadrature_seed": 1729,
+  "resolution": 128,
+  "true_alpha": 0.375,
+  "measured_rv": {
+    "null": 93
+  },
+  "solar_masses": 100000.0,
+  "centre_shift_b": null,
+  "bh": {
+    "null": {
+      "best_fraction": 0.002,
+      "best_alpha": 0.75,
+      "fraction_central95": [
+        0.0005209562614723681,
+        0.010870386865530568
+      ],
+      "fraction_median": 0.0035453099554874925,
+      "fraction_upper95": 0.009498300894231634,
+      "alpha_central95": [
+        0.2928406344382027,
+        0.8649236674664873
+      ],
+      "twice_delta_loglike_vs_no_extra_mass": 4.1389570998253475
+    }
+  },
+  "dark": {
+    "null": {
+      "best_fraction": 0.0,
+      "best_alpha": 0.75,
+      "fraction_central95": [
+        0.0016387693747024897,
+        0.14693254916071818
+      ],
+      "fraction_median": 0.039512629385502346,
+      "fraction_upper95": 0.12695506558131842,
+      "alpha_central95": [
+        0.31764783238930766,
+        0.8666422061729493
+      ],
+      "twice_delta_loglike_vs_no_extra_mass": 0.0
+    }
+  },
+  "alpha_at_zero_mass": {
+    "best": 0.75,
+    "central95": [
+      0.2953993550925625,
+      0.8649853283621651
+    ]
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "bright_0.50": {
+    "stars": {
+      "fraction": 0.0,
+      "alpha": 0.29,
+      "stellar_mass": 160000.0,
+      "delta_loglike": 0.0,
+      "largest_single_gain": 0.0,
+      "by_radius": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "bh": {
+      "fraction": 0.0,
+      "alpha": 0.29,
+      "stellar_mass": 160000.0,
+      "delta_loglike": 0.0,
+      "largest_single_gain": 0.0,
+      "by_radius": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "dark": {
+      "fraction": 0.3,
+      "alpha": 0.5,
+      "stellar_mass": 138500.0,
+      "delta_loglike": 24.27838548318818,
+      "largest_single_gain": 2.8387369492909436,
+      "by_radius": [
+        1.1364467110571166,
+        5.7454568180220065,
+        6.357767920641402,
+        2.6314452143275817,
+        8.407268819140079
+      ]
+    }
+  },
+  "bright_0.90": {
+    "stars": {
+      "fraction": 0.0,
+      "alpha": 0.29,
+      "stellar_mass": 160000.0,
+      "delta_loglike": 0.0,
+      "largest_single_gain": 0.0,
+      "by_radius": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "bh": {
+      "fraction": 0.0,
+      "alpha": 0.29,
+      "stellar_mass": 160000.0,
+      "delta_loglike": 0.0,
+      "largest_single_gain": 0.0,
+      "by_radius": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "dark": {
+      "fraction": 0.3,
+      "alpha": 0.5,
+      "stellar_mass": 138000.0,
+      "delta_loglike": 24.47265828014985,
+      "largest_single_gain": 2.8031583548621253,
+      "by_radius": [
+        1.3636662431637543,
+        5.7408081387587915,
+        6.299396048563816,
+        2.6572388085832004,
+        8.411549041080287
+      ]
+    }
+  },
+  "bright_0.99": {
+    "stars": {
+      "fraction": 0.0,
+      "alpha": 0.28,
+      "stellar_mass": 159000.0,
+      "delta_loglike": 0.0,
+      "largest_single_gain": 0.0,
+      "by_radius": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "bh": {
+      "fraction": 0.0,
+      "alpha": 0.28,
+      "stellar_mass": 159000.0,
+      "delta_loglike": 0.0,
+      "largest_single_gain": 0.0,
+      "by_radius": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "dark": {
+      "fraction": 0.3,
+      "alpha": 0.48,
+      "stellar_mass": 137500.0,
+      "delta_loglike": 25.312902433143645,
+      "largest_single_gain": 2.7871530926144104,
+      "by_radius": [
+        2.0351819615217597,
+        5.272396127686726,
+        5.769638499364627,
+        3.0198212797180966,
+        9.215864564852437
+      ]
+    }
+  },
+  "faint_0.50": {
+    "stars": {
+      "fraction": 0.0,
+      "alpha": 0.77,
+      "stellar_mass": 194000.0,
+      "delta_loglike": 0.0,
+      "largest_single_gain": 0.0,
+      "by_radius": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "bh": {
+      "fraction": 0.035,
+      "alpha": 0.62,
+      "stellar_mass": 171500.0,
+      "delta_loglike": 19.56266762763974,
+      "largest_single_gain": 2.4404017812638994,
+      "by_radius": [
+        16.298492756287203,
+        -2.401884778680783,
+        1.7683347164575531,
+        3.8977249335757636,
+        0.0
+      ]
+    },
+    "dark": {
+      "fraction": 0.0,
+      "alpha": 0.77,
+      "stellar_mass": 194000.0,
+      "delta_loglike": 0.0,
+      "largest_single_gain": 0.0,
+      "by_radius": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "faint_0.90": {
+    "stars": {
+      "fraction": 0.0,
+      "alpha": 0.76,
+      "stellar_mass": 193000.0,
+      "delta_loglike": 0.0,
+      "largest_single_gain": 0.0,
+      "by_radius": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "bh": {
+      "fraction": 0.035,
+      "alpha": 0.61,
+      "stellar_mass": 170500.0,
+      "delta_loglike": 17.248922540041296,
+      "largest_single_gain": 2.451772350631778,
+      "by_radius": [
+        14.659336980823289,
+        -2.4747459301269847,
+        1.4395061154412296,
+        3.624825373903763,
+        0.0
+      ]
+    },
+    "dark": {
+      "fraction": 0.0,
+      "alpha": 0.76,
+      "stellar_mass": 193000.0,
+      "delta_loglike": 0.0,
+      "largest_single_gain": 0.0,
+      "by_radius": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "faint_0.99": {
+    "stars": {
+      "fraction": 0.0,
+      "alpha": 0.76,
+      "stellar_mass": 192000.0,
+      "delta_loglike": 0.0,
+      "largest_single_gain": 0.0,
+      "by_radius": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "bh": {
+      "fraction": 0.035,
+      "alpha": 0.61,
+      "stellar_mass": 169500.0,
+      "delta_loglike": 17.157251970943072,
+      "largest_single_gain": 2.459647433794279,
+      "by_radius": [
+        14.917703074827891,
+        -2.4153829061465126,
+        1.516472433302261,
+        3.138459368959435,
+        0.0
+      ]
+    },
+    "dark": {
+      "fraction": 0.0,
+      "alpha": 0.76,
+      "stellar_mass": 192000.0,
+      "delta_loglike": 0.0,
+      "largest_single_gain": 0.0,
+      "by_radius": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,3 @@
+SELECT source_id, dr3_source_id
+FROM gaiadr4.dr3_neighbourhood
+WHERE source_id BETWEEN 5413493877866758144 AND 5413520266145824767 AND probable_match = 'true'

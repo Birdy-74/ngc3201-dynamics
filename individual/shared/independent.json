@@ -1,0 +1,38 @@
+{
+  "stars": {
+    "family": "stars",
+    "fraction": "0.0",
+    "mass": "180500.0",
+    "bright_alpha": "0.38",
+    "faint_alpha": "0.68",
+    "delta": {
+      "bright": 0.0,
+      "faint": 0.0
+    },
+    "joint_delta": 0.0
+  },
+  "bh": {
+    "family": "bh",
+    "fraction": "0.003",
+    "mass": "178500.0",
+    "bright_alpha": "0.38",
+    "faint_alpha": "0.68",
+    "delta": {
+      "bright": -3.309593010624667,
+      "faint": 2.0523971714355866
+    },
+    "joint_delta": -1.2571958391890803
+  },
+  "dark": {
+    "family": "dark",
+    "fraction": "0.1",
+    "mass": "174500.0",
+    "bright_alpha": "0.46",
+    "faint_alpha": "0.77",
+    "delta": {
+      "bright": 9.117152726179484,
+      "faint": -3.3491405599488644
+    },
+    "joint_delta": 5.768012166230619
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "repeats": 160,
+  "seed": 511,
+  "baseline": {
+    "family": "baseline",
+    "fraction": 0.0,
+    "alpha": 0.5,
+    "stellar_msun": 173961.21008783608,
+    "scale_pc": 5.17,
+    "Q": 106.03289140831679,
+    "bins": 29
+  },
+  "bins": [
+    {
+      "inner": 0.4,
+      "outer": 0.8,
+      "bright": 128,
+      "faint": 208,
+      "observed_gap_kms": 2.2464796323407468,
+      "mock_median_kms": 0.033301888177723615,
+      "mock_central95_kms": [
+        -0.7323305433713284,
+        0.7370955410751182
+      ],
+      "mock_at_least_observed": 0
+    },
+    {
+      "inner": 0.8,
+      "outer": 1.5,
+      "bright": 306,
+      "faint": 783,
+      "observed_gap_kms": 0.8944679578364969,
+      "mock_median_kms": -0.011406154396290447,
+      "mock_central95_kms": [
+        -0.3812598458749014,
+        0.36893350924448487
+      ],
+      "mock_at_least_observed": 0
+    },
+    {
+      "inner": 1.5,
+      "outer": 2.5,
+      "bright": 505,
+      "faint": 1493,
+      "observed_gap_kms": 0.6842011220734934,
+      "mock_median_kms": 0.006585335729464514,
+      "mock_central95_kms": [
+        -0.27201008218210143,
+        0.3083697980712478
+      ],
+      "mock_at_least_observed": 0
+    }
+  ]
+}

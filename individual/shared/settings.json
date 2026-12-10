@@ -1,0 +1,8 @@
+{
+  "power": 9,
+  "seed": 657,
+  "selection": "positions fixed; no count likelihood",
+  "reference_mass": 160000.0,
+  "primary_outlier_fraction": 0.02,
+  "shortlist": "shared_shortlist.csv"
+}
