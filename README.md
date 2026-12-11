@@ -1,5 +1,7 @@
 # How much unseen mass could a globular cluster hide?
 
+For the current NGC 3201 analysis start with the [multimass results](multimass/RESULTS.md). The [methods guide](multimass/README.md) explains how individual motions enter the likelihood, how the earlier ring statistic Q is calculated, and how to reproduce the Hubble and outer-membership checks.
+
 Start with [first_model.py](first_model.py). It computes two stellar systems with the **same density at every radius**. In one, the velocities have no preferred direction. In the other, stars far from the centre move preferentially along the radius. Run the script and compare the density ratio with the anisotropy in the next column. This is the central idea of the tutor's globular-cluster exercise.
 
 There are two experiments here. In the **mock experiment** we know the correct answer because we generated the stars. In the **observational experiment** we use Gaia DR4 measurements of NGC 3201, the globular cluster illustrated in [the tutor's reference, §9 and Fig. 17](https://arxiv.org/html/2612.03738v1#S9). The two experiments have separate catalogues, fits and plots.

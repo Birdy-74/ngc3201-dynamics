@@ -1,5 +1,7 @@
 # NGC 3201 and the mock experiments
 
+The [multimass analysis](multimass/RESULTS.md) follows up the bright/faint discrepancy below using a shared gravitational field, Hubble reference stars and independent Gaia comparison fields. The [statistical methods](multimass/README.md#numerical-method-and-confidence-family) give the definitions of the ring score Q and the individual-star likelihood.
+
 ## What the real Gaia data show
 
 NGC 3201 has a well-resolved decline in velocity dispersion with projected radius. The sky-radial proper-motion dispersion falls from **5.37 km/s** in the innermost 0.4 arcmin to **2.27 km/s** at 16–21 arcmin. A central point mass improves a simple fit to the main sample. **The improvement disappears when the comparison is restricted to brighter stars.** The same data therefore give a reason to investigate the stellar population and selection before quoting a black-hole mass limit.

@@ -1,0 +1,22 @@
+{
+  "hst_rows": 33471,
+  "optical_quality_rows": 10533,
+  "gaia_rows": 23930,
+  "hst_epoch": 2015.0,
+  "gaia_epoch": 2017.5,
+  "sha256": "b3381c14451915108ba2fdef65ef0c4096ce5e786f017ea42cf337c8b5c3cc87",
+  "frame_offset_arcsec": [
+    0.0005213537620569753,
+    0.000405313373072147
+  ],
+  "median_separation_arcsec": 0.0029096245311437106,
+  "coefficients": [
+    -0.07942648468842352,
+    0.39184478068278383,
+    -0.3792294545414757
+  ],
+  "calibration_n": 2971,
+  "heldout_n": 818,
+  "heldout_abs_error_68": 0.015430001674570336,
+  "heldout_abs_error_95": 0.13971872333156227
+}

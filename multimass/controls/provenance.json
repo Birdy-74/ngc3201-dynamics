@@ -1,0 +1,12 @@
+{
+  "east": {
+    "archive_rows": 2050,
+    "quality_rows": 1898,
+    "sha256_uncompressed": "91fed93d80335b1e4126a48e24ebe14dd78a2020b5086c68a2d8dd8340ff10f1"
+  },
+  "west": {
+    "archive_rows": 2489,
+    "quality_rows": 2295,
+    "sha256_uncompressed": "5d153dc8cbf1b5016fd5b596d7ab00c09a14f37d75b78da6d467b03f01127238"
+  }
+}
