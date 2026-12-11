@@ -1,5 +1,7 @@
 # NGC 3201 and the mock experiments
 
+The latest [multimass black-hole comparison](multimass/black_hole/README.md) fits the cluster motion and stellar populations jointly and reports what the actual Gaia footprint can detect. Its [methods and confidence guide](multimass/black_hole/METHODS.md) links each result to its data and calculation.
+
 The [multimass analysis](multimass/RESULTS.md) follows up the bright/faint discrepancy below using a shared gravitational field, Hubble reference stars and independent Gaia comparison fields. The [statistical methods](multimass/README.md#numerical-method-and-confidence-family) give the definitions of the ring score Q and the individual-star likelihood.
 
 ## What the real Gaia data show

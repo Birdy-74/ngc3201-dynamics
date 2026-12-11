@@ -1,6 +1,8 @@
 # How much unseen mass could a globular cluster hide?
 
-For the current NGC 3201 analysis start with the [multimass results](multimass/RESULTS.md). The [methods guide](multimass/README.md) explains how individual motions enter the likelihood, how the earlier ring statistic Q is calculated, and how to reproduce the Hubble and outer-membership checks.
+Start with the [NGC 3201 black-hole comparison](multimass/black_hole/README.md). It fits four stellar mass groups, tests whether the data distinguish a central black hole from extra measurement scatter, and gives examples of cluster models that survive a joint confidence test. The [statistical and numerical guide](multimass/black_hole/METHODS.md) explains each step and links to the code and data.
+
+The [Gaia–Hubble comparison and mass-segregation results](multimass/RESULTS.md) show which stars reach the final sample and where the two instruments disagree. The [earlier methods guide](multimass/README.md) gives the ring statistic Q and the outer membership-cut checks.
 
 Start with [first_model.py](first_model.py). It computes two stellar systems with the **same density at every radius**. In one, the velocities have no preferred direction. In the other, stars far from the centre move preferentially along the radius. Run the script and compare the density ratio with the anisotropy in the next column. This is the central idea of the tutor's globular-cluster exercise.
 

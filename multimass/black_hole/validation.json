@@ -1,0 +1,46 @@
+{
+  "equilibria": 56,
+  "maximum_errors": {
+    "null_reference_relative": 0.0019503389502089075,
+    "stellar_mass_absolute": 1.4765877409672612e-10,
+    "half_mass_absolute": 7.937993389750542e-05,
+    "projected_mass_relative": 0.0001940912456634969,
+    "cusp_slope_absolute": 0.00027480948223002066,
+    "kepler_variance_relative": 0.0002658180824497425
+  },
+  "sampled_moments": [
+    {
+      "q": 0.0,
+      "group": 1,
+      "R": 0.1,
+      "stars": 80000,
+      "variance_residual_in_mc_errors": [
+        -0.015042987249943376,
+        -0.17973144029284194,
+        0.3979673287906277
+      ]
+    },
+    {
+      "q": 0.010000000000019958,
+      "group": 2,
+      "R": 0.002,
+      "stars": 80000,
+      "variance_residual_in_mc_errors": [
+        0.6729004979563591,
+        0.6406483202411183,
+        -0.054289891676948206
+      ]
+    },
+    {
+      "q": 0.020000000000009836,
+      "group": 1,
+      "R": 0.12,
+      "stars": 80000,
+      "variance_residual_in_mc_errors": [
+        -0.13516159769104347,
+        1.4433700838525139,
+        0.8546260490718876
+      ]
+    }
+  ]
+}

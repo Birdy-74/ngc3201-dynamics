@@ -1,0 +1,13 @@
+design,min_mass_factor,max_mass_factor,scenario,method,trials,detections
+fixed_sky,0.7,1.3,quoted,quoted,300,8
+fixed_sky,0.7,1.3,extra,quoted,300,266
+fixed_sky,0.7,1.3,leakage,quoted,300,270
+fixed_sky,0.7,1.3,quoted,profiled,300,9
+fixed_sky,0.7,1.3,extra,profiled,300,11
+fixed_sky,0.7,1.3,leakage,profiled,300,17
+generated_sky,0.7,1.3,quoted,quoted,300,17
+generated_sky,0.7,1.3,extra,quoted,300,266
+generated_sky,0.7,1.3,leakage,quoted,300,275
+generated_sky,0.7,1.3,quoted,profiled,300,18
+generated_sky,0.7,1.3,extra,profiled,300,13
+generated_sky,0.7,1.3,leakage,profiled,300,11

@@ -62,7 +62,8 @@ def wilson(k, n):
     return max(0.0, centre - half), min(1.0, centre + half)
 
 
-def run(path):
+def reference_catalogues(path):
+    """Align HUGS and Gaia and estimate Gaia-band brightness for every Hubble star."""
     if hashlib.sha256(path.read_bytes()).hexdigest() != SHA256:
         raise ValueError("HUGS file differs from the documented release")
     data = np.loadtxt(path, usecols=(20, 21, 24, 25, 26, 27, 30, 31, 32, 33, 34))
@@ -102,6 +103,35 @@ def run(path):
         & (color < 1.8)
     )
     predicted, calibration = hst_g(f606, f814, G[gi], train)
+    return (
+        h,
+        r,
+        s,
+        g,
+        color,
+        predicted,
+        prob,
+        offset,
+        calibration,
+        len(data),
+        float(np.median(sep[train])),
+    )
+
+
+def run(path):
+    (
+        h,
+        r,
+        s,
+        g,
+        color,
+        predicted,
+        prob,
+        offset,
+        calibration,
+        n_hst,
+        median_separation,
+    ) = reference_catalogues(path)
     # Same HST magnitude estimates are used in numerator and denominator.
     # No unmatched source is assigned its nearest neighbour's G value.
     rows = []
@@ -167,14 +197,14 @@ def run(path):
                     )
     write_rows(HERE / "hubble_recovery.csv", rows)
     summary = dict(
-        hst_rows=len(data),
+        hst_rows=n_hst,
         optical_quality_rows=len(h),
         gaia_rows=len(g),
         hst_epoch=2015.0,
         gaia_epoch=2017.5,
         sha256=SHA256,
         frame_offset_arcsec=offset.tolist(),
-        median_separation_arcsec=float(np.median(sep[train])),
+        median_separation_arcsec=median_separation,
         **calibration,
     )
     (HERE / "hubble_checks.json").write_text(json.dumps(summary, indent=2))

@@ -1,0 +1,24 @@
+{
+  "null_comparisons": [
+    {
+      "distance_kpc": 4.74,
+      "stars": 320,
+      "moment_difference": -0.0011543318196345353,
+      "full_DF_differences": [
+        -0.1699991978034916,
+        -0.14645115316284318
+      ]
+    },
+    {
+      "distance_kpc": 5.4,
+      "stars": 320,
+      "moment_difference": -0.001078571894140623,
+      "full_DF_differences": [
+        -0.17147910653039844,
+        -0.12664205043245147
+      ]
+    }
+  ],
+  "max_central_profile_loss_change": 2.2638087102677673e-06,
+  "comparison_units": "log density in angular PM and physical LOS velocity"
+}

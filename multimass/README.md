@@ -1,5 +1,7 @@
 # A multimass model for NGC 3201
 
+The [black-hole methods guide](black_hole/METHODS.md) extends the model below to nonzero point masses, variable remnant fractions, speed-dependent selection and simulation-calibrated confidence sets. [Latest results](black_hole/README.md)
+
 The [results and figures](RESULTS.md) compare three things we can measure separately. How many Hubble stars survive our Gaia cuts? How fast are the stars selected by different membership rules? Can one gravitational field explain how fast the bright and faint groups move?
 
 ## What gravity do the stars feel?
