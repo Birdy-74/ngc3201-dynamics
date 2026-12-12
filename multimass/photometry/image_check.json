@@ -1,0 +1,11 @@
+{
+  "zero_points": [
+    31.37813118730757,
+    30.395373296820086
+  ],
+  "training_n": 2490,
+  "templates": 2337,
+  "matches": 17246,
+  "measured": 17373,
+  "trials_per_ring": 30000
+}

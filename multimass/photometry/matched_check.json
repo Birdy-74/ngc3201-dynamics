@@ -1,0 +1,9 @@
+{
+  "matched": 1389,
+  "both_usable": 1034,
+  "median_hst_minus_gaia": 0.00366243840153907,
+  "absolute_difference_50_90": [
+    0.003959592196351447,
+    0.014539929079768133
+  ]
+}
