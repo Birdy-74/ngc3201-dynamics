@@ -1,0 +1,7 @@
+radius_arcsec,hubble,gaia_all,gaia_central_sample,common_in_aperture,matched_any_final_gaia,absent_from_final_gaia
+3,10,1,1,0,0,10
+6,32,6,5,2,2,30
+12,108,32,31,27,27,81
+24,372,126,124,106,107,265
+48,1248,462,454,395,395,853
+90,3232,1551,1533,1389,1389,1843

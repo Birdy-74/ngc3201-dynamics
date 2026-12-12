@@ -1,5 +1,7 @@
 # How the black-hole comparison works
 
+The [new Hubble and Gaia methods](nested/METHODS.md) cover the alternative stellar response to a central mass, the membership normalisation, an integration audit and tests of the published physical scales. This page describes the original Gaia experiment.
+
 The [results](README.md) give the measurements and recovery rates. The unit of black-hole mass in the code is $q=M_\bullet/M_\star$. Here $M_\star$ includes stellar remnants. A fitted value of $q=0.005$ means 500 solar masses in a cluster with 100,000 solar masses in stars and remnants.
 
 ## Give the black hole and the stars a consistent gravitational field

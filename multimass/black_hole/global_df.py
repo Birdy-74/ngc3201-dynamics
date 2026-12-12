@@ -1,9 +1,12 @@
 """Re-rank the global multimass fits using the full distribution of velocities."""
 
+from dataclasses import replace
+
 import numpy as np
-from scipy.special import ndtri
+from scipy.interpolate import CubicSpline
+from scipy.special import ndtri, roots_legendre
 from scipy.stats import qmc
-from equilibrium import HERE, FAMILIES, load_models, energy_df
+from equilibrium import HERE, FAMILIES, Equilibrium, load_models, velocity_integrals
 from catalogue import write_rows
 from cluster_likelihood import _velocity_proposal
 from individual.individual_fit import REF, restore_density, mixed_log
@@ -12,13 +15,70 @@ from joint_cluster import ClusterData, NAMES, physical_row, read_table, coordina
 from recovery import velocity_log
 
 
+def refined_profile(model, factor=16):
+    """Resolve curvature before using fast linear lookups in the star integral.
+
+    A fractional interpolation error of 0.001 in projected density can shift
+    a sum over 12,000 log probabilities by 12. Refine both the potential in
+    the numerator and the projected density in the denominator. Keep all the
+    original knots and leave the original equilibrium and analytic core alone.
+    """
+    if factor < 1 or int(factor) != factor:
+        raise ValueError("Expected an integer refinement factor >= 1")
+    factor = int(factor)
+    old = np.log(model.r)
+    new = np.interp(
+        np.arange((len(old) - 1) * factor + 1) / factor, np.arange(len(old)), old
+    )
+    r = np.exp(new)
+    r[::factor] = model.r
+
+    def smooth(values):
+        return CubicSpline(old, values, axis=-1)(new)
+
+    fine = replace(
+        model,
+        r=r,
+        stellar_phi=smooth(model.stellar_phi),
+        surface=np.maximum(0, smooth(model.surface)),
+        variance=np.maximum(0, smooth(model.variance)),
+        enclosed=smooth(model.enclosed),
+    )
+    if isinstance(model, Equilibrium):
+        # The original archive projected a piecewise linear potential. A
+        # smoother interpolant changes that integral slightly, so recompute it.
+        rho = velocity_integrals(
+            r, fine.potential(r), fine.join, fine.s2, fine.ra, fine.A, power=fine.power
+        ).T
+        fine.surface = project_density(r, rho)
+    return fine
+
+
+def project_density(r, rho, order=112):
+    """Both sides of each line of sight, using dz = r du for z = R sinh u."""
+    stride = max(1, (len(r) - 1) // 3000)
+    R = r[:-1:stride, None]
+    x, w = roots_legendre(order)
+    umax = np.arccosh(r[-1] / R)
+    rr = R * np.cosh(umax * (x + 1) / 2)
+    density = CubicSpline(np.log(r), rho, axis=1)
+    sigma = np.sum(umax * rr * w * np.maximum(0, density(np.log(rr))), axis=-1)
+    profile = CubicSpline(
+        np.log(np.r_[R[:, 0], r[-1]]),
+        np.column_stack((sigma, np.zeros(len(rho)))),
+        axis=1,
+    )
+    return np.maximum(0, profile(np.log(r)))
+
+
 class Integrator:
     def __init__(self, data, power, seed):
         self.data = data
         self.unit = qmc.Sobol(4, scramble=True, seed=seed).random_base2(power)
         self.shifts = np.random.default_rng(seed + 1).random((len(data.s), 4))
 
-    def stars(self, m, x):
+    def stars(self, m, x, *, members_only=False):
+        """Log densities in the observation frame, optionally before adding contaminants."""
         d = self.data
         mean, R, c, s, sky, physical = d.geometry(x)
         # Convert the two sky components to physical km/s at this trial distance.
@@ -77,16 +137,15 @@ class Integrator:
                 - (2 + d.rv[ix].astype(int))[:, None] * np.log(REF.kms)
             )
             offset = logw.max(axis=1)
-            s2 = m.s2[group, None]
-            f = (
-                m.A[group, None]
-                * energy_df(m.potential(r) - kinetic / ratio, m.join, s2, m.power)
-                * np.exp(-L2 / (2 * ratio * m.ra[group, None] ** 2 * s2))
-            )
+            f = m.phase_density(group[:, None], r, kinetic / ratio, L2 / ratio)
             prob = restore_density(
                 (f * np.exp(logw - offset[:, None])).sum(axis=1), offset, surface, ratio
             )
-            ll[ix] = mixed_log(prob, broad[ix], 0.01 * x[9]) + 2 * np.log(scale)
+            if members_only:
+                with np.errstate(divide="ignore"):
+                    ll[ix] = np.log(prob) + 2 * np.log(scale)
+            else:
+                ll[ix] = mixed_log(prob, broad[ix], 0.01 * x[9]) + 2 * np.log(scale)
         return ll
 
 

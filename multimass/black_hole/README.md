@@ -1,5 +1,7 @@
 # Does NGC 3201 need a central black hole?
 
+**Follow-up with a separately selected Hubble sample.** [Read the new comparison with published NGC 3201 models](nested/README.md). The new fit includes 30 stars inside six arcseconds that are absent from the final Gaia sample. The simulations and confidence statements on this page describe the earlier sample and assumptions.
+
 **The Gaia and Hubble motions are compatible with zero central black-hole mass.** We tested 56 gravitational equilibria in which stars of different masses have different spatial and velocity distributions. All four stellar populations and any central black hole contribute to the same gravity. The full Gaia fit uses 12,431 stars, including 494 with line-of-sight velocities. The central experiments use the 1,533 selected stars within 1.5 arcmin and with Gaia magnitude G between 13 and 19.5. Only 49 of these have a line-of-sight velocity, and only five lie within 0.1 arcmin of the adopted centre. [Individual Gaia measurements](../../observed/members.csv) · [Model and likelihood guide](METHODS.md)
 
 ## Could central measurement errors imitate a black hole?
@@ -35,6 +37,8 @@ On the real central Gaia sample the noise-aware moment fit peaks at a black-hole
 Using the full shape of the velocity distribution on those same central measurements selects **zero** at all three integration resolutions. At 4,096 draws per star the 0.25% model is only **0.34** behind zero in twice log likelihood. Detection and accurate mass measurement are separate questions. In an independent validation catalogue with a genuine 1,815-solar-mass hole, the full likelihood preferred 3,629 solar masses. The true 1% fraction was only 1.59 behind the best, while zero was 17.27 behind. [Full likelihood and individual mock checks](central_profiles.csv)
 
 ## What does the full Gaia catalogue prefer?
+
+**Numerical update.** Recomputing the projected density and gravitational potential on a finer grid changes the 3.81 loss quoted below to 4.00 at the same fitted parameters. The ordering is unchanged. The published tables below retain their original values. [Check at 4,096 draws per star](nested/audit.csv)
 
 The fit lets the distance, centre, cluster motion, size, stellar mass, central measurement scatter and outlier fraction move together. It also tries different amounts of low-mass stars and remnants. In the initial full-distribution comparison, both independent integrations selected **zero central mass**. Moving from zero to 0.1%, 0.5% and 1% of stellar mass cost **3.5, 22.2 and 61.9** respectively in twice log likelihood at the better-resolved integration. Each fraction gets its own refitted cluster. The log-likelihood differences rank models under this error law. The confidence calculation checks how well those rankings distinguish models when the contaminant distribution is uncertain. [All 56 global fits](joint_cluster_fits.csv) · [Full velocity-likelihood comparisons](global_df_fits.csv)
 

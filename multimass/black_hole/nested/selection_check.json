@@ -1,0 +1,9 @@
+{
+  "stars": 1533,
+  "quoted_slope": -0.4742242572437237,
+  "null_slope_loss_change": 4.132380126975477e-07,
+  "double_order_loss_change": 1.749867806211114e-09,
+  "max_abs_mc_z": 2.3653721217973387,
+  "mc_draws_per_star": 50000,
+  "mc_stars": 50
+}

@@ -1,5 +1,7 @@
 # NGC 3201 with several stellar masses
 
+The [new Hubble analysis](black_hole/nested/README.md) uses 3,232 stars selected independently of Gaia membership. It compares one central object with a compact group of objects, and checks the faint-star discrepancy just outside the central field.
+
 The [central-black-hole follow-up](black_hole/README.md) uses these Hubble measurements to calibrate mock catalogues, compares population models with and without a point mass, and tests a joint confidence family. [Statistics, assumptions and code](black_hole/METHODS.md)
 
 **The largest central bright–faint velocity difference depends on which telescope measures the same stars.** Between 0.4 and 0.8 arcmin, Gaia gives a radial velocity spread on the sky of 3.98 km/s for 101 bright stars and 6.00 km/s for 205 faint stars. Hubble measures 3.96 and 4.00 km/s for those same two groups. Both instruments agree closely on the bright stars. The faint stars account for most of the disagreement. Here “radial” means towards or away from the centre **on the sky**. All observational dispersions on this page use 4.74 kpc to convert angular motions to km/s. [Matched measurements](hubble_pm_spreads.csv) · [Hubble motion catalogue, Libralato et al.](https://archive.stsci.edu/hlsp/hacks)

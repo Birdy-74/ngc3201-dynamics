@@ -1,0 +1,45 @@
+{
+  "interpolation_factors": [
+    1,
+    8,
+    16,
+    32
+  ],
+  "loglike_256": {
+    "previous": [
+      -72287.92687730225,
+      -72279.55198866557,
+      -72279.4665586698,
+      -72279.44468135972
+    ],
+    "none": [
+      -72280.33398318532,
+      -72279.45231237278,
+      -72279.44195919043,
+      -72279.43936461737
+    ]
+  },
+  "intrinsic_hubble_checks": [
+    {
+      "kind": "none",
+      "q": 0.0,
+      "max_variance_error": 0.005992772953699266,
+      "max_scaled_covariance_error": 0.0034926334441945503,
+      "max_density_error": 2.009176415984637e-05
+    },
+    {
+      "kind": "point",
+      "q": 0.005,
+      "max_variance_error": 0.00620043626851019,
+      "max_scaled_covariance_error": 0.00276728176950325,
+      "max_density_error": 4.3772865081948e-05
+    },
+    {
+      "kind": "extended",
+      "q": 0.005,
+      "max_variance_error": 0.004118220650920046,
+      "max_scaled_covariance_error": 0.005157076555402102,
+      "max_density_error": 5.6652750942354224e-05
+    }
+  ]
+}

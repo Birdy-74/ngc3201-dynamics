@@ -1,0 +1,9 @@
+{
+  "null_variance_difference": 0.0006163308011972735,
+  "refined_variance_differences": [
+    0.00013963326239485596,
+    7.202343498624586e-05
+  ],
+  "projected_mass_error": 8.403913864807322e-08,
+  "models": 33
+}

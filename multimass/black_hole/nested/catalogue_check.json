@@ -1,0 +1,15 @@
+{
+  "source": "Libralato et al. (2022), HACKS v1.0, doi:10.17909/jpfd-2m08",
+  "sha256": "eab43de087b12e577c0a5aef5bd7893832e58522a79b4e9875a913760fa26428",
+  "input": 17268,
+  "selected": 3232,
+  "match": 1389,
+  "frame_shift_arcsec": [
+    -0.049188037362512205,
+    0.011393866156190313
+  ],
+  "median_match_arcsec": 0.0013034637512721063,
+  "flag_one": 0,
+  "flag_one_entire_catalogue": 22,
+  "different_pm": 3232
+}
