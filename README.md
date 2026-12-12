@@ -1,4 +1,22 @@
-# How much unseen mass could a globular cluster hide?
+# NGC 3201 · Stellar dynamics
+
+How do crowding and the distribution of ordinary stars affect the evidence for unseen mass in this globular cluster?
+
+**Start here** · [Stellar masses and crowding](https://github.com/Birdy-74/ngc3201-dynamics/blob/multimass-selection/multimass/photometry/README.md) · [The central black-hole test](https://github.com/Birdy-74/ngc3201-dynamics/blob/multimass-selection/multimass/black_hole/nested/README.md) · [Reproduce the measurements](https://github.com/Birdy-74/ngc3201-dynamics/blob/multimass-selection/multimass/photometry/METHODS.md)
+
+The latest analysis lives on [multimass-selection](https://github.com/Birdy-74/ngc3201-dynamics/tree/multimass-selection). The guide links there. The original Gaia study remains on this branch.
+
+| Browse | What you’ll find |
+|---|---|
+| [01 · Results](https://github.com/Birdy-74/ngc3201-dynamics/blob/multimass-selection/01-results/README.md) | Read the findings, from current measurements to earlier experiments. |
+| [02 · Figures](https://github.com/Birdy-74/ngc3201-dynamics/blob/multimass-selection/02-figures/README.md) | Browse all 18 plots, grouped by scientific question. |
+| [03 · Data and tables](https://github.com/Birdy-74/ngc3201-dynamics/blob/multimass-selection/03-data/README.md) | Find the observations, stellar masses, simulations and fitted parameters. |
+| [04 · Methods and code](https://github.com/Birdy-74/ngc3201-dynamics/blob/multimass-selection/04-methods/README.md) | Trace each calculation from the equations to its Python implementation. |
+| [05 · References and earlier work](https://github.com/Birdy-74/ngc3201-dynamics/blob/multimass-selection/05-references/README.md) | Find the original papers, catalogue credits and the first Gaia study. |
+
+**Which results go together?** The Hubble images show that crowding exaggerates the central excess of heavier stars. The earlier black-hole fits still use their original stellar masses. Those fits give no secure detection.
+
+## Original Gaia study and setup
 
 Start with [first_model.py](first_model.py). It computes two stellar systems with the **same density at every radius**. In one, the velocities have no preferred direction. In the other, stars far from the centre move preferentially along the radius. Run the script and compare the density ratio with the anisotropy in the next column. This is the central idea of the tutor's globular-cluster exercise.
 
