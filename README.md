@@ -1,12 +1,22 @@
-# How much unseen mass could a globular cluster hide?
+# NGC 3201 · Stellar dynamics
 
-The [stellar masses and radial counts](multimass/photometry/README.md) use colour and brightness to check which stars enter the motion samples. We also measure how often Hubble misses stars by adding artificial stars to its images. [Methods and data](multimass/photometry/METHODS.md)
+How do crowding and the distribution of ordinary stars affect the evidence for unseen mass in this globular cluster?
 
-Start with [what 372 Hubble stars tell us about the centre of NGC 3201](multimass/black_hole/nested/README.md). We tested how the same stars change the case for a central black hole when we use different models of the surrounding cluster. The [methods and reproduction guide](multimass/black_hole/nested/METHODS.md) connects the calculation to Binney and the published NGC 3201 study.
+**Start here** · [Stellar masses and crowding](multimass/photometry/README.md) · [The central black-hole test](multimass/black_hole/nested/README.md) · [Reproduce the measurements](multimass/photometry/METHODS.md)
 
-The [earlier Gaia black-hole comparison](multimass/black_hole/README.md) fits four stellar mass groups, tests whether the data distinguish a central black hole from extra measurement scatter, and gives examples of cluster models that survive a joint confidence test. The [statistical and numerical guide](multimass/black_hole/METHODS.md) explains each step and links to the code and data.
+| Browse | What you’ll find |
+|---|---|
+| [01 · Results](01-results/README.md) | Read the findings, from current measurements to earlier experiments. |
+| [02 · Figures](02-figures/README.md) | Browse all 18 plots, grouped by scientific question. |
+| [03 · Data and tables](03-data/README.md) | Find the observations, stellar masses, simulations and fitted parameters. |
+| [04 · Methods and code](04-methods/README.md) | Trace each calculation from the equations to its Python implementation. |
+| [05 · References and earlier work](05-references/README.md) | Find the original papers, catalogue credits and the first Gaia study. |
 
-The [Gaia–Hubble comparison and mass-segregation results](multimass/RESULTS.md) show which stars reach the final sample and where the two instruments disagree. The [earlier methods guide](multimass/README.md) gives the ring statistic Q and the outer membership-cut checks.
+**Which results go together?** The Hubble images show that crowding exaggerates the central excess of heavier stars. The earlier black-hole fits still use their original stellar masses. Those fits give no secure detection.
+
+![Projected number density and stellar mass ratios in NGC 3201](multimass/photometry/profiles.png)
+
+## Original Gaia study and setup
 
 Start with [first_model.py](first_model.py). It computes two stellar systems with the **same density at every radius**. In one, the velocities have no preferred direction. In the other, stars far from the centre move preferentially along the radius. Run the script and compare the density ratio with the anisotropy in the next column. This is the central idea of the tutor's globular-cluster exercise.
 
