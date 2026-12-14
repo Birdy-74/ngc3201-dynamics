@@ -4,95 +4,132 @@
 
 [Mass estimates](#mass-scale) · [Radial counts](#profiles) · [Central motions](#motion)
 
-Select a figure title to open the full image.
+Each caption explains what to compare. Angles are measured from the cluster centre. One arcminute equals 60 arcseconds.
+
 ## Stellar masses and crowding
 
-### [Mass scale](../multimass/photometry/mass_scale.png)
+### Mass scale
+
+The dots on the right show typical masses. The lines show the middle 80% of stars. The faint motion samples still miss most of the low-mass stars seen in the deep image.
 
 ![Mass scale](../multimass/photometry/mass_scale.png)
 
-### [Profiles](../multimass/photometry/profiles.png)
+### Profiles
+
+Read across the right panel. The ratio falls from 61 heavier stars per 100 lighter stars in the inner field to 31 in the outer fields. The grey strip has no data.
 
 ![Profiles](../multimass/photometry/profiles.png)
 
-### [Recovery](../multimass/photometry/recovery.png)
+### How many stars does crowding hide?
 
-![Recovery](../multimass/photometry/recovery.png)
+Compare the orange and blue curves at the same magnitude. The centre loses more faint stars. On the right the corrected ratios are lower, especially near the centre.
+
+![How many stars does crowding hide?](../multimass/photometry/recovery.png)
 
 
 ## Hubble central motions
 
-### [Mismatch](../multimass/black_hole/nested/mismatch.png)
+### Where the velocity model misses the observations
 
-![Mismatch](../multimass/black_hole/nested/mismatch.png)
+A point above zero indicates more scatter than predicted. Extra measurement noise improves agreement in the shaded ring, which was selected after inspecting the data.
 
-### [Motion](../multimass/black_hole/nested/motion.png)
+![Where the velocity model misses the observations](../multimass/black_hole/nested/mismatch.png)
+
+### Motion
+
+The dots are the same Hubble measurements on both sides. Inside 6 arcseconds, the four-population prediction without a point mass is already close to the observed spread.
 
 ![Motion](../multimass/black_hole/nested/motion.png)
 
 
 ## Gaia central mass models
 
-### [Mass distance](../multimass/black_hole/mass_distance.png)
+### Why mass and distance move together
 
-![Mass distance](../multimass/black_hole/mass_distance.png)
+The tilted ellipse shows how a more distant cluster can fit the same angular motions if its mass increases. This is a local approximation for one model.
 
-### [Mass family](../multimass/black_hole/mass_family.png)
+![Why mass and distance move together](../multimass/black_hole/mass_distance.png)
 
-![Mass family](../multimass/black_hole/mass_family.png)
+### How well do alternative central masses fit?
 
-### [Recovery](../multimass/black_hole/recovery.png)
+Lower loss on the left means a better full-sample fit. On the right, a separate prediction test accepts some models that rank much lower.
 
-![Recovery](../multimass/black_hole/recovery.png)
+![How well do alternative central masses fit?](../multimass/black_hole/mass_family.png)
+
+### Can Gaia recover an artificial black hole?
+
+Left, all simulated clusters lack a central hole. The tall bar counts false detections. Right, the detection fraction rises with the mass inserted into the simulations.
+
+![Can Gaia recover an artificial black hole?](../multimass/black_hole/recovery.png)
 
 
 ## Mass segregation and telescope comparisons
 
-### [Model family](../multimass/model_family.png)
+### Segregation and distance uncertainty
 
-![Model family](../multimass/model_family.png)
+The left panel shows the mass and distance trade-off in the first four-group model. On the right, several values of the segregation parameter give nearly the same score.
 
-### [Same star motions](../multimass/same_star_motions.png)
+![Segregation and distance uncertainty](../multimass/model_family.png)
 
-![Same star motions](../multimass/same_star_motions.png)
+### The same stars measured twice
 
-### [Selection and motion](../multimass/selection_and_motion.png)
+Solid lines give Gaia spreads and dashed lines give Hubble spreads. The largest disagreement is among faint stars at 0.4 to 0.8 arcminutes.
 
-![Selection and motion](../multimass/selection_and_motion.png)
+![The same stars measured twice](../multimass/same_star_motions.png)
+
+### Who survives the motion cuts?
+
+From left to right, compare the fraction reaching Gaia, the outer spread under different cuts and the observed bright–faint gap against simulations.
+
+![Who survives the motion cuts?](../multimass/selection_and_motion.png)
 
 
 ## Individual stars and rings
 
-### [Mass preferences](../individual/mass_preferences.png)
+### Separate fits to bright and faint stars
 
-![Mass preferences](../individual/mass_preferences.png)
+The vertical scale is the gain in log likelihood over the stars-only model. The two groups prefer different additions to gravity. Neither curve establishes a detection.
+
+![Separate fits to bright and faint stars](../individual/mass_preferences.png)
 
 
 ## Original Gaia fits
 
-### [Brightness control](../observed_results/brightness_control.png)
+### Can the quoted errors explain the difference?
 
-![Brightness control](../observed_results/brightness_control.png)
+The diamonds show the measured faint-minus-bright gap. The intervals come from simulated stars drawn from one population with the reported Gaia errors.
 
-### [NGC 3201 matched](../observed_results/ngc3201_matched.png)
+![Can the quoted errors explain the difference?](../observed_results/brightness_control.png)
 
-![NGC 3201 matched](../observed_results/ngc3201_matched.png)
+### What happens when the star list changes?
 
-### [NGC 3201 profiles](../observed_results/ngc3201_profiles.png)
+The left panel compares the same motion component in different samples. The right compares three components measured on the same stars.
 
-![NGC 3201 profiles](../observed_results/ngc3201_profiles.png)
+![What happens when the star list changes?](../observed_results/ngc3201_matched.png)
 
-### [NGC 3201 selection](../observed_results/ngc3201_selection.png)
+### How velocity spread changes with radius
 
-![NGC 3201 selection](../observed_results/ngc3201_selection.png)
+The sky map shows which stars have spectra. The other panels compare velocity spreads with radius, separately for the three directions of motion.
+
+![How velocity spread changes with radius](../observed_results/ngc3201_profiles.png)
+
+### How much of the sample has spectra?
+
+The left panel counts detected stars before a completeness correction. The right panel shows why the faintest stars contribute almost no line-of-sight velocities.
+
+![How much of the sample has spectra?](../observed_results/ngc3201_selection.png)
 
 
 ## Original simulations
 
-### [Anisotropy](../mock_results/anisotropy.png)
+### Different orbits at the same density
 
-![Anisotropy](../mock_results/anisotropy.png)
+Radial bias changes the relative sizes of radial and sideways velocity spreads. The models share a density profile, so counts alone cannot identify the orbit distribution.
 
-### [Mass experiments](../mock_results/mass_experiments.png)
+![Different orbits at the same density](../mock_results/anisotropy.png)
 
-![Mass experiments](../mock_results/mass_experiments.png)
+### Recovering a known mass in simulations
+
+The vertical marks indicate the injected values. The curves show which values remain plausible after marginalising over the mix of orbital directions.
+
+![Recovering a known mass in simulations](../mock_results/mass_experiments.png)

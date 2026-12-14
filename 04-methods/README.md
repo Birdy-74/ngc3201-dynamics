@@ -4,6 +4,15 @@
 
 ## Choose a calculation
 
+| Statistic | Formula | Interpretation |
+|---|---|---|
+| Ring fit | $Q=\sum_b[(\widehat\sigma_b-\sigma_b)/s_b]^2$ | Measured minus predicted spread divided by its error, squared and summed. Smaller wins. |
+| Individual fit | $\ell=\sum_i\ln p_i$ | $p_i$ is a density for star $i$'s measured motions at its position. Larger wins. |
+| Signed central loss | $D=2(\ell_{\rm without}-\ell_{\rm with})$ | Positive favours leaving out the extra mass. |
+| Trial mass loss | $T(q)=2(\ell_{\rm best}-\ell_{\rm trial})$ | Nonnegative. Test against simulations for that mass fraction. |
+
+Keep the stars, observed components and units fixed when comparing scores.
+
 - [Mass estimates and artificial-star recovery](../multimass/photometry/METHODS.md)
 - [Hubble motion predictions and central masses](../multimass/black_hole/nested/METHODS.md)
 - [Gaia likelihood, simulations and confidence regions](../multimass/black_hole/METHODS.md)
@@ -23,7 +32,8 @@ python multimass/black_hole/nested/test_nested.py
 python multimass/photometry/test_photometry.py
 ```
 
-## Stellar masses and crowding
+<details>
+<summary>Stellar masses and crowding</summary>
 
 - [colours.py](../multimass/photometry/colours.py)
 - [extract.py](../multimass/photometry/extract.py)
@@ -35,7 +45,10 @@ python multimass/photometry/test_photometry.py
 - [recovery.py](../multimass/photometry/recovery.py)
 - [test_photometry.py](../multimass/photometry/test_photometry.py)
 
-## Hubble central motions
+</details>
+
+<details>
+<summary>Hubble central motions</summary>
 
 - [audit.py](../multimass/black_hole/nested/audit.py)
 - [centre.py](../multimass/black_hole/nested/centre.py)
@@ -51,7 +64,10 @@ python multimass/photometry/test_photometry.py
 - [test_nested.py](../multimass/black_hole/nested/test_nested.py)
 - [validate_embedded.py](../multimass/black_hole/nested/validate_embedded.py)
 
-## Gaia central mass models
+</details>
+
+<details>
+<summary>Gaia central mass models</summary>
 
 - [confidence_family.py](../multimass/black_hole/confidence_family.py)
 - [equilibrium.py](../multimass/black_hole/equilibrium.py)
@@ -68,7 +84,10 @@ python multimass/photometry/test_photometry.py
 - [validate.py](../multimass/black_hole/validate.py)
 - [validate_likelihood.py](../multimass/black_hole/validate_likelihood.py)
 
-## Mass segregation and telescope comparisons
+</details>
+
+<details>
+<summary>Mass segregation and telescope comparisons</summary>
 
 - [catalogue.py](../multimass/catalogue.py)
 - [distance_check.py](../multimass/distance_check.py)
@@ -88,7 +107,10 @@ python multimass/photometry/test_photometry.py
 - [test_multimass.py](../multimass/test_multimass.py)
 - [where_preference.py](../multimass/where_preference.py)
 
-## Individual stars and rings
+</details>
+
+<details>
+<summary>Individual stars and rings</summary>
 
 - [check_shared.py](../individual/check_shared.py)
 - [check_winners.py](../individual/check_winners.py)
@@ -99,7 +121,10 @@ python multimass/photometry/test_photometry.py
 - [shared_gravity.py](../individual/shared_gravity.py)
 - [test_individual.py](../individual/test_individual.py)
 
-## Project setup and original models
+</details>
+
+<details>
+<summary>Project setup and original models</summary>
 
 - [check_brightness.py](../check_brightness.py)
 - [check_models.py](../check_models.py)
@@ -113,3 +138,5 @@ python multimass/photometry/test_photometry.py
 - [plot_selection.py](../plot_selection.py)
 - [prepare_observed.py](../prepare_observed.py)
 - [run_mock.py](../run_mock.py)
+
+</details>

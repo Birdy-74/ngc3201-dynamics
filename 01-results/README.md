@@ -4,6 +4,14 @@
 
 ## What have we learned?
 
+**No secure central black-hole detection.** For the innermost 32 Hubble stars, the measured spread is 0.183 mas/yr. A model with four stellar populations predicts 0.189 without the proposed 1,144-solar-mass object and 0.243 with it. The score uses all 372 stars reserved for testing, including these 32.
+
+**Crowding explains part of the apparent concentration of heavier stars.** Let $H=N_{\rm heavy}/N_{\rm light}$. The excess $100(H_{\rm inner}/H_{\rm outer}-1)$ falls from 23.5% to 14.6% after correction when comparing 0–40 with 40–90 arcseconds. These measurements have yet to be fitted together with the motions.
+
+![Recovery test](../multimass/photometry/recovery.png)
+
+## Evidence by question
+
 | Question | Read first | Follow the evidence |
 |---|---|---|
 | Are heavier stars more concentrated? | [Stellar masses and missed stars](../multimass/photometry/README.md) | [Corrected radial counts](../multimass/photometry/image_profiles.csv) |

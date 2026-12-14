@@ -18,7 +18,8 @@ Keep Gaia identifiers as text when importing into spreadsheets. The three stella
 
 Compressed CSV files end in .gz. NumPy arrays end in .npz. Each table stays with the script that produces it.
 
-## Stellar masses and crowding
+<details>
+<summary>Stellar masses and crowding</summary>
 
 - [aperture_check.csv](../multimass/photometry/aperture_check.csv)
 - [calibration.json](../multimass/photometry/calibration.json)
@@ -47,7 +48,10 @@ Compressed CSV files end in .gz. NumPy arrays end in .npz. Each table stays with
 - [sequence.csv](../multimass/photometry/sequence.csv)
 - [stack_trials.npz](../multimass/photometry/stack_trials.npz)
 
-## Hubble central motions
+</details>
+
+<details>
+<summary>Hubble central motions</summary>
 
 - [apertures.csv](../multimass/black_hole/nested/apertures.csv)
 - [audit.csv](../multimass/black_hole/nested/audit.csv)
@@ -69,7 +73,10 @@ Compressed CSV files end in .gz. NumPy arrays end in .npz. Each table stays with
 - [selection_check.json](../multimass/black_hole/nested/selection_check.json)
 - [sensitivity.csv](../multimass/black_hole/nested/sensitivity.csv)
 
-## Gaia central mass models
+</details>
+
+<details>
+<summary>Gaia central mass models</summary>
 
 - [baseline.npz](../multimass/black_hole/baseline.npz)
 - [central_profiles.csv](../multimass/black_hole/central_profiles.csv)
@@ -105,7 +112,10 @@ Compressed CSV files end in .gz. NumPy arrays end in .npz. Each table stays with
 - [training_reference.csv](../multimass/black_hole/training_reference.csv)
 - [validation.json](../multimass/black_hole/validation.json)
 
-## Mass segregation and telescope comparisons
+</details>
+
+<details>
+<summary>Mass segregation and telescope comparisons</summary>
 
 - [controls/control_east.adql](../multimass/controls/control_east.adql)
 - [controls/control_east.csv.gz](../multimass/controls/control_east.csv.gz)
@@ -137,7 +147,10 @@ Compressed CSV files end in .gz. NumPy arrays end in .npz. Each table stays with
 - [preference_by_radius.csv](../multimass/preference_by_radius.csv)
 - [refined.csv](../multimass/refined.csv)
 
-## Individual stars and rings
+</details>
+
+<details>
+<summary>Individual stars and rings</summary>
 
 - [comparison.json](../individual/comparison.json)
 - [confirmed/counts.json](../individual/confirmed/counts.json)
@@ -162,7 +175,10 @@ Compressed CSV files end in .gz. NumPy arrays end in .npz. Each table stays with
 - [shortlist.csv](../individual/shortlist.csv)
 - [verified_winners.json](../individual/verified_winners.json)
 
-## Gaia source catalogues
+</details>
+
+<details>
+<summary>Gaia source catalogues</summary>
 
 - [field.adql](../observed/field.adql)
 - [field.csv.gz](../observed/field.csv.gz)
@@ -174,7 +190,10 @@ Compressed CSV files end in .gz. NumPy arrays end in .npz. Each table stays with
 - [sample.json](../observed/sample.json)
 - [vb21_ngc3201.txt.gz](../observed/vb21_ngc3201.txt.gz)
 
-## Original Gaia fits
+</details>
+
+<details>
+<summary>Original Gaia fits</summary>
 
 - [bright_only_model_grid.csv](../observed_results/bright_only_model_grid.csv)
 - [bright_only_profiles.csv](../observed_results/bright_only_profiles.csv)
@@ -195,7 +214,10 @@ Compressed CSV files end in .gz. NumPy arrays end in .npz. Each table stays with
 - [standard_profiles.csv](../observed_results/standard_profiles.csv)
 - [summary.json](../observed_results/summary.json)
 
-## Original simulations
+</details>
+
+<details>
+<summary>Original simulations</summary>
 
 - [bh_injected_bh_grid.csv](../mock_results/bh_injected_bh_grid.csv)
 - [bh_injected_bh_posterior.csv](../mock_results/bh_injected_bh_posterior.csv)
@@ -212,3 +234,5 @@ Compressed CSV files end in .gz. NumPy arrays end in .npz. Each table stays with
 - [shifted_centre_bh_grid.csv](../mock_results/shifted_centre_bh_grid.csv)
 - [shifted_centre_bh_posterior.csv](../mock_results/shifted_centre_bh_posterior.csv)
 - [summary.json](../mock_results/summary.json)
+
+</details>
