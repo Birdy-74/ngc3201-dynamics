@@ -6,6 +6,12 @@
 
 Each caption explains what to compare. Angles are measured from the cluster centre. One arcminute equals 60 arcseconds.
 
+## Refitting simulated clusters
+
+![Extra mass penalties and simulation outcomes](../multimass/black_hole/nested/joint_mock/joint.png)
+
+**Left.** A higher curve means the extra mass fits worse than zero on real stars. Changing the assumed stellar masses reduces that penalty. **Right.** Each row represents 100 new simulations. A point mass of 1,176 solar masses raised 87 flags. In 32 of those, the extended model scored higher. [Trial counts](../multimass/black_hole/nested/joint_mock/recovery.csv)
+
 ## Selection in the central field
 
 On the left, the fainter star in a pair can be harder to recover than the published model suggests. On the right, even a successful match often fails later motion and membership checks.

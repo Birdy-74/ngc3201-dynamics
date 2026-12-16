@@ -2,6 +2,46 @@
 
 **The answer changes when we change how the ordinary stars are distributed.** We found no compelling evidence for a single central black hole. We also found that our earlier Gaia comparison gave too much weight to the outskirts when judging some central masses. A small central object or a concentration of stellar remnants remains possible.
 
+## What changes when we refit the whole cluster?
+
+**The combined Hubble and Gaia measurements still favour zero extra central mass.** In simulations, the same test often detected extra gravity but confused a point mass with a compact distribution of matter. That distinction matters when interpreting a possible black hole.
+
+We use the 3,232 Hubble stars inside 90″ and 10,880 Gaia stars outside, including 427 with spectra. Each star enters once. We keep the observed sky positions, errors and availability of spectra. We draw new depths and velocities for cluster members, add measurement errors and include occasional unrelated or badly measured stars. This tests what we can learn from the stars we actually have. The five Gaia cuts in the earlier Gaia-only experiment apply to a different sample.
+
+**First, update the stellar masses.** Among these stars the median estimated primary mass is 0.742 solar masses for the faint group and 0.811 for the bright group. The earlier model used 0.65 and 0.80. We rebuilt the equilibrium so each group's density, velocity distribution and contribution to gravity could respond. We kept the four groups' total mass shares fixed. The radial star counts remain an independent check.
+
+**Then fit each simulated catalogue as we fit the real one.** Each candidate gets a fresh estimate of the cluster mass, size, distance, motion, extra Gaia scatter and contamination. We fix the centre. We first fit the predicted velocity spreads, then score the full distribution of velocities at those parameters. The second score also tests how many unusually fast stars the model predicts. We keep the fitted parameters from the first step when calculating it.
+
+Let $q=M_{\rm central}/M_\star$ be the ratio of added mass to ordinary stellar mass including remnants, and let $\ell$ be the summed log likelihood of the motions. For a particular candidate the penalty is $D=2[\ell(0)-\ell(q)]$. A positive penalty means that zero fits better. Here are the results for $q=0.005$ using the full distributions on the real stars. The fitted stellar mass can vary, so fixing the ratio still allows the added mass in solar units to change.
+
+| Mass assigned to each group | Point mass penalty | Extended mass penalty |
+|---|---:|---:|
+| Earlier assignments | 32.96 | 21.63 |
+| Updated primary masses | 23.31 | 16.92 |
+| Include possible companions in the mass | 18.60 | 13.83 |
+
+Changing the assigned masses weakens the preference for zero. All three choices still favour zero across the tested grid. Under the updated zero model, the estimated ordinary mass including remnants is 235,236 solar masses and the fitted distance is 5.02 kpc. For the two updated alternatives at 0.5%, the refitted masses are 1,205 and 1,201 solar masses, respectively. The extended model has a scale radius of 0.257 pc.
+
+![Real-star fit penalties and the number of simulated clusters flagged for extra central mass](joint_mock/joint.png)
+
+**How to read the right panel.** We gave the test three choices. One has zero added mass. The other two contain $0.005\times235{,}236\simeq1{,}176$ solar masses, either in a point or spread over a Plummer scale of 0.237 pc. Here we set the mass using the same starting cluster for every simulation. We used 199 simulations with no added mass to set a threshold targeting 5% false alarms. A flag means that at least one of the two alternatives beat zero by more than this threshold. We then tested 100 fresh catalogues in each row.
+
+| What we put in | No flag | Flag, point preferred | Flag, extended preferred |
+|---|---:|---:|---:|
+| No extra mass | 95 | 0 | 5 |
+| Point mass | 13 | 55 | 32 |
+| Extended mass | 38 | 20 | 42 |
+
+**Of the 100 point-mass simulations, 87 raised a flag and only 55 favoured the correct shape.** Conversely, 20 of the 100 extended-mass simulations produced a flag favouring a point. The shape preferences were often small. In 63 of the 100 point-mass simulations the two alternatives were less than one log likelihood unit apart. These counts do not establish that any individual shape identification is secure.
+
+For the same three choices, using only velocity spreads flagged 69 point-mass and 53 extended-mass simulations. The full distribution raised those counts to 87 and 62. We also searched 11 models using the faster score. With a point inserted, the middle 68% of best-fitting central masses ran from 620 to 1,865 solar masses. This range describes the scatter in simulated answers. It cannot serve as a confidence interval for NGC 3201.
+
+**Two additional checks.** We also redrew the Hubble measurements, fitted the 2,860 stars at 24–90″ and predicted the 372 inside 24″. The Hubble test favoured zero on the real stars and flagged 50 of 100 simulated point masses of about 734 solar masses. The updated Gaia-only test accounted for the preferential loss of fast stars and flagged 18 of 100 simulated point masses of about 907 solar masses. Its small preference for extra mass was common in zero-mass simulations, with a simulated tail probability of 0.165. These tests share stars with the joint analysis and have different physical scales. We do not combine their probabilities.
+
+**Limits.** All 11 real-data models were scored using the full velocity distributions. The repeated full-distribution test covers the three choices above. Its threshold applies only to those choices. The simulations assume one stellar population mix and one centre. They test motion measurements at the observed positions. They cannot tell us how many stars both telescopes missed. A different distribution of remnants, a different centre or a different model for measurement errors could change the answer. We have no model-independent upper limit.
+
+[Recovery rates](joint_mock/recovery.csv) · [Fitted parameters](joint_mock/recovered_parameters.csv) · [Real scores](joint_mock/full_observed.csv) · [Equations and reproduction](METHODS.md#refitting-simulated-hubble-and-gaia-catalogues)
+
 ## The most revealing test
 
 Choose two descriptions of the same cluster. Use the motions of 2,860 Hubble stars between 24 and 90 arcseconds from the centre to set the stellar mass scale. Set aside the motions of the **372 stars inside 24 arcseconds**. Now ask which model better predicts those stars, with or without the extra mass. Both sides use the same measurements and the same treatment of measurement errors and possible nonmembers.
@@ -95,7 +135,7 @@ Just **3.32 of the 32.96** in the point-mass comparison comes from the innermost
 
 We would report **no secure detection and no general upper bound**. The follow-up [radial counts by stellar mass](../../photometry/README.md) correct for stars missed by Hubble.
 
-They provide an additional test of the assumed distribution of ordinary stars. We have kept the motion fits above unchanged. [Dickson et al., §5.3.4](https://arxiv.org/pdf/2308.13037#page=14) also discuss the sensitivity of NGC 3201's inferred remnant content to how strongly stars of different masses segregate. A population of stellar black holes and a single central black hole are different hypotheses.
+They provide an additional test of the assumed distribution of ordinary stars. The older comparisons here use the original stellar masses. The new simulations at the top use the measured group medians. Neither fit scores the star counts. [Dickson et al., §5.3.4](https://arxiv.org/pdf/2308.13037#page=14) also discuss the sensitivity of NGC 3201's inferred remnant content to how strongly stars of different masses segregate. A population of stellar black holes and a single central black hole are different hypotheses.
 
 [Methods, Binney references and reproduction commands](METHODS.md) · [Earlier Gaia fits and calibrated confidence families](../README.md)
 

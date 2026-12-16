@@ -1,0 +1,7 @@
+{
+  "max_scaled_gradient_error": 8.127974406467106e-06,
+  "draws_per_location": 60000,
+  "max_abs_second_moment_z": 2.0708553249366033,
+  "max_replay_error": 0.0,
+  "replays": 12
+}

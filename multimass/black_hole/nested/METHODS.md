@@ -2,6 +2,107 @@
 
 [Read the findings first](README.md). References to James Binney, *Stellar Dynamics for Physicists*, use the printed pages of the second edition. The earlier draft has different page numbers. The code files below contain the actual calculations.
 
+## Refitting simulated Hubble and Gaia catalogues
+
+The [joint experiment](joint_mock/recovery.csv) tests parameter recovery, sensitivity to central gravity and confusion between a point and an extended mass. The Hubble prediction and the earlier central Gaia selection are separate experiments. All three use the updated four-component distribution function. The earlier comparisons further down use their original mass assignments.
+
+### Rebuild the stellar equilibrium
+
+The reference is the existing low26_rem8 family with mass fractions 0.26, 0.36, 0.30 and 0.08 in low-mass stars, faint tracers, bright tracers and remnants. Remove any Gaia counterpart already represented by Hubble. Match the retained stars to the photometry by integer identifier. Of the 10,411 faint and 3,701 bright stars, 9,831 and 3,540 have usable primary masses. The other stars retain their group membership in the velocity fit.
+
+| Masses in solar units | Faint | Bright |
+|---|---:|---:|
+| Earlier model | 0.650 | 0.800 |
+| Median estimated primary | 0.742 | 0.811 |
+| Median estimated system including companions | 0.785 | 0.876 |
+
+The [tracer table](joint_mock/tracers.csv) supplies group medians. We use the primary estimates for the simulations. System masses are a sensitivity check on the real data. We retain 0.35 and 0.95 solar masses for the other groups. In the reference host the velocity scale varies as $s_j\propto m_j^{-\delta}$ with $\delta=0.5$. The input to the new solve is therefore
+
+$$
+s_{j,\rm new}^2=s_{j,\rm old}^2
+\left(\frac{m_{j,\rm old}}{m_{j,\rm new}}\right)^{2\delta}.
+$$
+
+This changes the distribution function before we solve for the potential and the four density normalisations. The index $j$ labels the stellar group and $s_j$ sets its velocity scale. The [builder](joint_mock/build.py) then repeats the circular-angular-momentum embedding below for each candidate. There is one shared null and a point and a Plummer model at each of 0.1%, 0.25%, 0.5%, 0.75% and 1% of ordinary stellar mass. The dimensionless input Plummer scale is 0.02 before the equilibrium readjusts. The physical radius varies with the fitted cluster size. The [real fit table](joint_mock/observed.csv) records those scales.
+
+### Generate a measurement at a fixed position
+
+For projected radius $R$, write $r^2=R^2+z^2$, speed $v$, and $\mu=v_r/v$. Here $z$ is depth, $v_r$ the velocity along the radius from the cluster centre and $\phi$ the direction around that radius. At fixed $R$ and mass group $j$ the probability element is proportional to
+
+$$
+v^2 f_j(r,v,\mu)\,dz\,dv\,d\mu\,d\phi.
+$$
+
+The [sampler](joint_mock/draw.py) integrates the angular part using [the same quadrature as the core prediction](predict_core.py). It draws depth and speed jointly using 96 depth nodes and 52 speed nodes. Both signs of depth are equally likely. It draws the host or cusp according to their contributions at that depth and speed. The nuclear component is isotropic. For the host, retain a uniform draw of $\mu$ between −1 and 1 with probability
+
+$$
+\exp\left[-\frac{r^2v^2(1-\mu^2)}{2r_{a,j}^2s_j^2}\right].
+$$
+
+Here $r_{a,j}$ sets the scale beyond which radial motions become more likely. Rotate into the measured axes, add the projected cluster motion and draw measurement errors using the Gaia covariance and the quoted Hubble errors. The 427 measured line-of-sight velocities retain their individual errors. All other spectra remain missing. Gaia's broad contaminants and both Hubble nuisance components are drawn from the same mixtures used for fitting. The extra Gaia variance affects faint stars at 90–180″. That ring was chosen after examining the observations. It remains fixed across the mocks.
+
+Each joint simulation uses the fitted zero model's dimensional parameters. With a nonzero injection we change the gravitational model at those same scales. [Injection parameters](joint_mock/injections.json) include the normalisation checks. The 11 hypotheses are refitted on every catalogue. Each fit adjusts the velocity scale, angular size, distance, three systemic motion components, extra Gaia variance, Gaia outlier fraction, two Hubble motion offsets and two Hubble nuisance fractions. This is the fixed-centre joint fit with 12 adjustable quantities.
+
+### Fit and calibrate
+
+[FastFit](joint_mock/fit_joint.py) evaluates derivatives of the existing likelihood. For simulated and observed stars we verify the fitted score against [Combined](compare.py). The [trial table](joint_mock/fits.csv) records all 5,489 fits, including fitted nuisance parameters. The [full distribution check](joint_mock/full.py) uses those moment-fit parameters without a further optimisation. We compute the full likelihood on all 11 real-data models for all three stellar prescriptions. For simulations we preselect indices 0, 5 and 6, corresponding to zero, a point at 0.5% and an extended component at 0.5%. The same indices are used for the three-model comparison on the real data.
+
+For an allowed set of candidates $\mathcal M$, define
+
+$$
+T=2\left[\max_{m\in\mathcal M}\ell_m-\ell_0\right],
+\qquad p_{\rm sim}=\frac{1+\#\{T_{\rm cal}\geq T\}}{200}.
+$$
+
+The calibration set contains the 199 zero-mass replicates numbered 100–298. The 100 test replicates for each truth are numbered 0–99. Flag extra mass for $p_{\rm sim}\leq0.05$. A flag is labelled by whichever alternative scores highest. Each row below uses its own threshold. The same catalogues can be scored in more than one way. The seven rows are dependent.
+
+| Test | False alarms / 100 | Point flagged / 100 | Extended flagged / 100 |
+|---|---:|---:|---:|
+| Joint, 11 candidates, velocity spreads | 4 | 69 | 53 |
+| Joint, 3 candidates, velocity spreads | 4 | 69 | 53 |
+| Joint, 3 candidates, full distributions | 5 | 87 | 62 |
+| Hubble prediction, velocity spreads | 6 | 45 | 8 |
+| Hubble prediction, full distributions | 6 | 50 | 9 |
+| Central Gaia, omit speed correction in fit | 9 | 18 | 17 |
+| Central Gaia, include speed correction in fit | 9 | 18 | 17 |
+
+The last two columns count any flag given the indicated injection. For the joint full-distribution test, 95% Wilson intervals for these two rates are 79–92% and 52–71%. They describe counting uncertainty at a fixed calibrated cutoff. The realised false-alarm rate can differ from the target of 5%. For the central Gaia corrected test, for example, nine false alarms in 100 trials give a 95% interval of about 5–16%.
+
+The [recovery table](joint_mock/recovery.csv) also gives $D=2(\ell_0-\ell_m)$ for the specific injected shape and fraction on the real stars. At 128 integration draws per star, the joint values are +22.24 and +16.06. None of 100 mocks generated under each respective alternative gives a penalty that large. This challenges those two specific injections within the assumed family. It does not rule out all central masses. The real stars give $T=0$ for the joint fits because the zero model scores highest. The resulting tail probability of one is a consequence of the statistic's lower boundary.
+
+**How close are the two shapes?** For each test catalogue in [the full scores](joint_mock/full_trials.csv), take the 128-draw rows for models 5 and 6. Form $\Delta=2(\ell_5-\ell_6)$, positive when the point mass wins. The median was +0.60 with a point injected and −1.06 with an extended mass injected. The two log likelihoods differed by less than one unit, $|\Delta|<2$, in 63 and 69 of the 100 cases respectively. This is a descriptive comparison across all trials, including cases with no flag. It is independent of the threshold used to flag extra mass.
+
+### Additional experiments and numerical checks
+
+- **Hubble alone.** [Holdout](joint_mock/holdout.py) fixes the angular half-mass radius at 6′. It fits the null velocity scale using the outer annulus to generate new motions. Each mock refits the scale, two offsets and two contamination fractions for each hypothesis on 2,860 outer stars. Only the 372 held-out central motions contribute to the test score. At the illustrative distance 4.74 kpc the injected 0.5% corresponds to about 734 solar masses. These [prediction trials](joint_mock/aperture.csv) use a fixed fraction, distinct from the fixed physical masses in the Vitral comparison.
+- **Gaia alone.** [Central selection](joint_mock/central.py) starts with the earlier 3,070 Hubble reference positions and repeats all five survey stages. We generate new velocities from the embedded models, resample error ellipses before membership, and apply speed-dependent cuts to noisy motions. The [paired fits](joint_mock/central.csv) compare omitting and including the selection normalisation on those same survivors. They use the earlier distance and size, with a 907-solar-mass injection. The real corrected score is 0.832, below its 1.464 threshold. The central Gaia cuts do not apply to the independently selected Hubble core.
+- **Parameters.** In the [joint grid search](joint_mock/recovered_parameters.csv), median recovered stellar mass and distance across 100 zero-mass tests were 236,026 solar masses and 5.006 kpc. The generating values were 235,236 and 5.022. The middle 68% of recovered central masses at the point injection spans 620–1,865 solar masses. These ranges condition on the simulated host, the retained positions and the nuisance assumptions.
+- **Integration.** [Real full scores](joint_mock/full_observed.csv) use 256 and 512 draws per star. We use 128 for the [matched joint calibration](joint_mock/full_trials.csv). The real joint point penalty at 0.5% changes from 22.24 at 128 to 23.31 at 512. Across the real catalogue and 12 replayed joint catalogues the largest absolute change in either signed penalty is 1.26. Hubble uses 512 draws with a 2,048-draw check, giving a maximum change of 0.105 across its checked catalogues. [Resolution checks](joint_mock/resolution.csv) use different integration seeds. The maximum change in $\Delta$ across the 13 checked joint catalogues was 0.60. The preferred shape stayed the same in those checks, although closer rankings can switch. We never transfer a cutoff from one score to another.
+- **Independent checks.** [Verification](joint_mock/verify.py) tests the analytic derivatives, compares sampled velocity variances with independent projections at three radii in both tracer groups, and replays 12 trial fits. The [diagnostics](joint_mock/checks.json) include the maximum discrepancy. The original joint fit penalties are recovered with the original masses.
+
+### Reproduce the updated simulations
+
+Run from the research branch root in PowerShell. The generated equilibrium arrays and mock measurements go to a scratch directory. The tables and figures are already included. The HUGS catalogue is required for the central Gaia experiment.
+
+```powershell
+$j = "multimass/black_hole/nested/joint_mock"
+$cache = Join-Path ([System.IO.Path]::GetTempPath()) "ngc3201-joint"
+$hugs = Join-Path $cache "hugs1.txt"
+$env:OPENBLAS_NUM_THREADS = "1"
+$env:OMP_NUM_THREADS = "1"
+python "$j/build.py" $cache
+python "$j/draw.py" $cache
+python "$j/recover.py" $cache
+python "$j/full.py" $cache
+python "$j/full.py" $cache --mock
+python "$j/holdout.py" $cache
+python multimass/get_hugs.py $hugs
+python "$j/central.py" $cache $hugs
+python "$j/summary.py"
+python "$j/verify.py" $cache
+python "$j/figures_joint.py"
+```
+
 ## Three different questions
 
 | Question | Positions and motions used | What varies |

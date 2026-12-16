@@ -19,6 +19,14 @@ Keep the stars, observed components and units fixed when comparing scores.
 - [Ring statistic Q and membership cuts](../multimass/README.md)
 - [Individual motion likelihoods](../individual/README.md)
 
+## Refitting the Hubble and Gaia samples
+
+1. [Build the four stellar populations](../multimass/black_hole/nested/joint_mock/build.py) using the estimated group masses and solve for their common gravity.
+2. [Draw new measurements](../multimass/black_hole/nested/joint_mock/draw.py) at fixed sky positions. [Refit 12 quantities](../multimass/black_hole/nested/joint_mock/fit_joint.py) for [each of 11 models](../multimass/black_hole/nested/joint_mock/recover.py).
+3. [Score the full velocity distributions](../multimass/black_hole/nested/joint_mock/full.py) at those fitted parameters. Use three choices for the repeated test and all 11 for real stars.
+4. [Predict the central Hubble stars](../multimass/black_hole/nested/joint_mock/holdout.py) and [repeat the Gaia cuts](../multimass/black_hole/nested/joint_mock/central.py) separately.
+5. [Calibrate the decision](../multimass/black_hole/nested/joint_mock/summary.py) with $T=2(\ell_{\rm best}-\ell_0)$. Here $T$ equals the trial mass loss at $q=0$. [Replay checks](../multimass/black_hole/nested/joint_mock/verify.py) · [Figure](../multimass/black_hole/nested/joint_mock/figures_joint.py) · [Equations and run order](../multimass/black_hole/nested/METHODS.md#refitting-simulated-hubble-and-gaia-catalogues)
+
 ## Gaia recovery and motion selection
 
 [Measure matches](../multimass/black_hole/selection/measure.py) · [Compare published surveys](../multimass/black_hole/selection/benchmark.py) · [Predict survival](../multimass/black_hole/selection/calibrate.py) · [Simulate](../multimass/black_hole/selection/simulate.py) · [Refit real stars](../multimass/black_hole/selection/refit.py) · [Check paired trials](../multimass/black_hole/selection/checks.py)

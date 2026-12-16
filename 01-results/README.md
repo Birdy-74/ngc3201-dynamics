@@ -14,6 +14,20 @@
 
 ![Central mass and selection](../multimass/black_hole/selection/mass_test.png)
 
+## Can we recognise a black hole in simulated data?
+
+We simulated measurements at 14,112 observed positions. For this test we fitted the cluster scale, distance, motion and error terms again for every candidate. The full velocity test chose between no extra mass, a point and an extended concentration. We set the threshold using a separate set of 199 simulations with no added mass.
+
+| Added mass | Flagged out of 100 | Of these, point preferred | Of these, extended preferred |
+|---|---:|---:|---:|
+| None | 5 | 0 | 5 |
+| 1,176 solar masses in a point | 87 | 55 | 32 |
+| 1,176 solar masses spread out | 62 | 20 | 42 |
+
+The combined Hubble and Gaia observations favour zero under all three choices of the typical stellar masses. A signal of extra gravity would still leave its source uncertain.
+
+[Recovery rates](../multimass/black_hole/nested/joint_mock/recovery.csv) · [Fitted parameters](../multimass/black_hole/nested/joint_mock/recovered_parameters.csv) · [Real scores](../multimass/black_hole/nested/joint_mock/full_observed.csv) · [Equations and reproduction](../multimass/black_hole/nested/METHODS.md#refitting-simulated-hubble-and-gaia-catalogues)
+
 ## Evidence by question
 
 | Question | Read first | Follow the evidence |

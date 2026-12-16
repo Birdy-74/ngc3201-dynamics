@@ -8,6 +8,10 @@
 |---|---|
 | Which Hubble stars survive Gaia cuts? | [Steps](../multimass/black_hole/selection/stages.csv) · [Pairs](../multimass/black_hole/selection/pairs.csv) · [DR3 and DR4](../multimass/black_hole/selection/releases.csv) · [HACKS](../multimass/black_hole/selection/validation.csv) |
 | How do the tests compare? | [Withheld sectors](../multimass/black_hole/selection/held_out.csv) · [Mock recovery](../multimass/black_hole/selection/detection.csv) · [Common rule](../multimass/black_hole/selection/paired.csv) · [Real likelihood](../multimass/black_hole/selection/real_profile.csv) |
+| Hubble and Gaia simulation inputs | [Masses by group](../multimass/black_hole/nested/joint_mock/tracers.csv) · [Inserted objects](../multimass/black_hole/nested/joint_mock/injections.json) |
+| Real stars, updated models | [Parameters](../multimass/black_hole/nested/joint_mock/observed.csv) · [Full velocity scores](../multimass/black_hole/nested/joint_mock/full_observed.csv) |
+| Simulations and fit recovery | [Detection rates](../multimass/black_hole/nested/joint_mock/recovery.csv) · [Recovered parameters](../multimass/black_hole/nested/joint_mock/recovered_parameters.csv) · [5,489 refits](../multimass/black_hole/nested/joint_mock/fits.csv) · [Full scores](../multimass/black_hole/nested/joint_mock/full_trials.csv) |
+| Checks on the simulation | [Hubble predictions](../multimass/black_hole/nested/joint_mock/aperture.csv) · [Gaia selection](../multimass/black_hole/nested/joint_mock/central.csv) · [Integration accuracy](../multimass/black_hole/nested/joint_mock/resolution.csv) · [Replay](../multimass/black_hole/nested/joint_mock/checks.json) |
 | Mass estimates by brightness | [Summary](../multimass/photometry/mass_summary.csv) |
 | Counts before and after correcting for crowding | [Central measurements](../multimass/photometry/image_contrasts.csv) |
 | Comparison with published counts | [Ring by ring](../multimass/photometry/profile_check.csv) |
