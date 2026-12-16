@@ -4,6 +4,8 @@
 
 **What we can measure more confidently** is how the stellar population changes with radius. The inner field contains about 61 heavier stars for every 100 lighter stars, compared with 31 in the outer fields. Missing faint stars exaggerates the difference. We measured that bias by adding artificial stars to Hubble images.
 
+**Gaia selection.** Of 160 likely members with a brighter neighbour closer than 0.5″, 120 have a Gaia match but only one enters our final motion sample. Sections 3 and 6 show where these stars disappear and how the losses affect the black-hole test.
+
 **Reading guide.** Sections 1–3 explain the measurements. Section 4 derives the scores. Sections 5–7 use them to test the black hole and explain the remaining uncertainty. The figures and worked examples are all on this page.
 
 | Symbol | Meaning |
@@ -135,6 +137,38 @@ Three checks determine how much weight to give the result.
 - **Known answer.** We used half the single-star injections to calibrate the correction. In the remaining half we set the true contrast to 1.000. We measured 1.104 before correction and 0.993 afterwards.
 - **Random uncertainty.** Repeating the observed counts and the recovery outcomes 2,000 times gave a middle 95% range of 1.013–1.291. A weak central trend remains plausible. This range omits errors common to all the images.
 - **Absolute counts.** Our totals inside 90″ are 12–20% lower than the published counts. The fractions of each mass group in the four common rings agree within 1.1 percentage points. We trust the radial shapes more than the totals. The two analyses share sky and may share exposures.
+
+### Which stars survive the Gaia cuts?
+
+The artificial stars above test how we count stars on Hubble images. To measure Gaia's recovery, we start with **real stars that Hubble already sees**. Inside 90″, 3,070 stars meet our optical quality cuts, have estimated Gaia magnitudes $13\leq G<19.5$ and have Hubble membership probabilities of at least 90%. This is the reference population for the next test. It can itself miss crowded or unusually fast stars.
+
+| Requirements added in order | All 3,070 | Faint stars inside 24″ |
+|---|---:|---:|
+| Hubble reference | 3,070 | 313 |
+| Matching Gaia DR4 entry at any brightness | 2,888 | 274 |
+| Same match in our field with measured $G\leq19.5$ | 2,860 | 269 |
+| Two usable proper motions and acceptable errors | 1,619 | 114 |
+| Unique match to an older membership estimate | 1,383 | 92 |
+| Membership probability at least 90% | 1,274 | 81 |
+
+For the last column, faint means $18\leq G<19.5$ as estimated from Hubble. **Gaia lists 87.5% of these stars, yet only 25.9% enter the fit.** The biggest single loss is the 155 stars that fail the motion-quality requirements. We require a valid error correlation, errors below 0.20 mas/yr in each direction and RUWE below 1.4. RUWE measures how well a simple model of the star's motion fits Gaia's measurements.
+
+We count every star against the original reference. Equivalently, multiply the chances of passing each successive step among those still eligible,
+
+$$
+P(\mathrm{final})=\frac{274}{313}\frac{269}{274}
+\frac{114}{269}\frac{92}{114}\frac{81}{92}=\frac{81}{313}.
+$$
+
+**The distance to a brighter neighbour matters.** Of 160 likely members with a brighter Hubble neighbour within 0.5″, 120 have a Gaia match, 39 pass the motion-quality cuts and only **one** has a usable membership link. That star passes the final cut. With no brighter neighbour within 2″, 769 of 1,490 enter the fit. These raw groups also differ in brightness and location.
+
+![Gaia recovery of close pairs and losses through the motion and membership cuts](multimass/black_hole/selection/recovery.png)
+
+**Left.** We check whether Gaia lists the fainter star when the brighter one already has a match, using the wider Hubble optical sample. Between 0.2″ and 0.3″ the [published pair model](https://arxiv.org/pdf/2612.17811#page=3) predicts 86% on average. We find 17 of 31, or 55%. Most of our neighbours are much fainter than the study's primary stars. The blue intervals show counting uncertainty.
+
+**Right.** Each bar uses all Hubble reference members in that separation range as its denominator. Green includes every cut. Here 0.5″ measures the separation of **two stars**. The 0.12″ matching tolerance measures how closely the two telescopes must agree on the position of **one star**.
+
+We fitted the chance of passing each step using brightness, radius and nearby stars. To check predictions, we divided the field into five sectors, fitted on four and predicted the fifth in turn. The first smooth model expected about five membership links among the 39 qualifying close neighbours. Allowing the probability to change more sharply with separation brought that prediction down to about two. We chose this refinement after inspecting the discrepancies. An independent field would give a stronger test.
 
 ## 4. How does gravity predict the motions?
 
@@ -278,11 +312,37 @@ We retained the model if either assumption gave $p>0.05$. For example, $k=12$ yi
 
 In one set, 15 of 17 examples survived, including a zero-mass model and one with 2,287 solar masses at the centre. These are examples that passed a particular prediction test. The largest example is **not a measured upper limit**.
 
+### Could the sample hide a black hole?
+
+A fast-moving star can carry evidence of a central mass. If the membership procedure rejects fast stars more often, that evidence becomes harder to see. We tested this on the **1,274 stars shared by the two selections** above. This smaller sample has 19 line-of-sight velocities. The earlier central Gaia analysis used 1,533 stars because it did not require a Hubble reference match.
+
+We found that stars with faster **Gaia-measured** motions were less likely to survive. We could also measure the speed with Hubble for 1,509 of the 1,619 stars with usable Gaia motions. On those same stars, the relationship was weaker and uncertain with Hubble speeds. Measurement problems can make a star appear fast and make a match unreliable. We cannot infer that the missing stars really move faster.
+
+For the simulations we kept the 3,070 Hubble positions and their neighbours fixed. We drew a new depth and velocity for each star, added correlated measurement errors and applied the five cuts. Each simulated cluster went through two versions of the last two steps, one with and one without a dependence on measured speed. The two versions shared the same stars, errors and random draws.
+
+| Central mass inserted | Speed omitted | Speed included |
+|---|---:|---:|
+| Zero, so any detection is false | 21/500 | 20/500 |
+| 907 solar masses | 166/500 | 162/500 |
+| 1,815 solar masses | 436/500 | 425/500 |
+
+Each column uses its own detection threshold calibrated on another 1,000 simulations with zero central mass. This gives both tests the same target false-alarm rate of 5%. Counting the paired versions gives 5,000 fits. **The test missed about two thirds of the 907-solar-mass holes** when speed affected selection.
+
+What if we keep the decision rule fixed? At the speed-dependent threshold, detections of the 907-solar-mass hole fell from 194 to 162. False alarms also fell, from 29 to 20. This explains why the difference is smaller after recalibrating each threshold.
+
+![Paired simulations and the central mass fit with and without correcting for motion selection](multimass/black_hole/selection/mass_test.png)
+
+**Real stars.** The test statistic is $T=2[\ell_{\rm best}-\ell(0)]$, where the same fitting procedure is used on real and simulated stars. We obtained $T=0.616$. Of the 1,000 zero-hole simulations with speed-dependent selection, 144 scored at least as high. The simulated tail probability is $(144+1)/(1000+1)=0.145$. **The data do not establish a detection.** This probability describes results under one zero-hole model.
+
+**A separate check.** We also corrected the velocity likelihood explicitly for preferential loss of fast measurements. The best tested ratio $M_\bullet/M_\star$ stayed at 0.5%. The corresponding mass moved from 574 to 604 solar masses as the fitted stellar mass changed. Zero remained close in score. The two curves on the right show how little this changed the preference. The simulated threshold above applies only to the original statistic.
+
+These simulations test our survey procedure on one arrangement of stars and one family of cluster models. They use the earlier bright and faint mass assignments. They cannot recover Hubble's missing stars, determine whether an unseen central mass is compact or extended, or set a general upper limit.
+
 ## 7. What follows from the evidence?
 
 1. **The mix of stars changes with radius.** Correcting for crowding reduces the apparent central excess. Our absolute counts still differ from the published counts.
 2. **The central mass depends on the assumed stellar distribution.** A fit to a single population can assign missing stellar gravity or extra measurement scatter to a black hole.
-3. **The new counts have yet to enter the motion fit.** The next calculation should predict the radial counts and individual motions together. It needs separate selection probabilities for detecting a source and obtaining a usable motion, and must account for stars present in both catalogues.
+3. **The new counts have yet to enter the motion fit.** The next calculation should predict the radial counts and individual motions together. We now measure the separate Gaia selection probabilities among Hubble candidates. A joint fit still needs to account for Hubble omissions, uncertain membership and stars seen by both telescopes.
 
 ## Evidence and further reading
 
@@ -290,6 +350,7 @@ The sections above give the full argument. These direct sources are for readers 
 
 | Question | Measurement | Calculation |
 |---|---|---|
+| How does Gaia selection affect the central test? | [Five steps](multimass/black_hole/selection/stages.csv) · [Paired trials](multimass/black_hole/selection/paired.csv) | [Selection equations and checks](multimass/black_hole/METHODS.md#how-hubble-stars-enter-the-gaia-sample) |
 | Which stars enter the study? | [Gaia selection and matched motions](multimass/RESULTS.md) | [Four-population model](multimass/README.md) |
 | What masses do their colours suggest? | [Mass estimates](multimass/photometry/mass_summary.csv) | [Light, dust and binaries](multimass/photometry/METHODS.md) |
 | How much does crowding matter? | [Correction tests](multimass/photometry/image_contrasts.csv) | [Count recovery](multimass/photometry/recovery.py) |

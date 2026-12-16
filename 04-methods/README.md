@@ -19,6 +19,12 @@ Keep the stars, observed components and units fixed when comparing scores.
 - [Ring statistic Q and membership cuts](../multimass/README.md)
 - [Individual motion likelihoods](../individual/README.md)
 
+## Gaia recovery and motion selection
+
+[Measure matches](../multimass/black_hole/selection/measure.py) · [Compare published surveys](../multimass/black_hole/selection/benchmark.py) · [Predict survival](../multimass/black_hole/selection/calibrate.py) · [Simulate](../multimass/black_hole/selection/simulate.py) · [Refit real stars](../multimass/black_hole/selection/refit.py) · [Check paired trials](../multimass/black_hole/selection/checks.py)
+
+The [derivation and commands](../multimass/black_hole/METHODS.md#how-hubble-stars-enter-the-gaia-sample) describe all five steps and the two different likelihood tests.
+
 ## Run the checks
 
 Use the repository root on the multimass-selection branch. These checks use the included data.

@@ -6,6 +6,8 @@
 
 | Looking for | File |
 |---|---|
+| Which Hubble stars survive Gaia cuts? | [Steps](../multimass/black_hole/selection/stages.csv) · [Pairs](../multimass/black_hole/selection/pairs.csv) · [DR3 and DR4](../multimass/black_hole/selection/releases.csv) · [HACKS](../multimass/black_hole/selection/validation.csv) |
+| How do the tests compare? | [Withheld sectors](../multimass/black_hole/selection/held_out.csv) · [Mock recovery](../multimass/black_hole/selection/detection.csv) · [Common rule](../multimass/black_hole/selection/paired.csv) · [Real likelihood](../multimass/black_hole/selection/real_profile.csv) |
 | Mass estimates by brightness | [Summary](../multimass/photometry/mass_summary.csv) |
 | Counts before and after correcting for crowding | [Central measurements](../multimass/photometry/image_contrasts.csv) |
 | Comparison with published counts | [Ring by ring](../multimass/photometry/profile_check.csv) |

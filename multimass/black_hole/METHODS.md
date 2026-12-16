@@ -61,6 +61,106 @@ In the central experiments we test quoted random errors, the full additional Gai
 
 A separate experiment adds wholly false catalogue entries with fresh positions, plausible formal errors, no spectroscopy and no underlying stellar orbit. We vary their post-selection rate from zero to 2% and use a 0.35 mas/yr heavy-tailed motion distribution around the cluster. These assumed rates test vulnerability to catalogue failures. Identifying the fraction caused by detector cosmic rays would require exposure-level information.
 
+## How Hubble stars enter the Gaia sample
+
+Starting with 3,070 likely Hubble members, 2,888 have a DR4 match, 2,860 satisfy the observed magnitude limit, 1,619 pass motion quality, 1,383 have a membership link and 1,274 pass its 90% threshold. [Counts by radius, brightness and neighbour](selection/stages.csv) and [matching checks](selection/matching.csv) record the denominators. This experiment uses the 90″ central region. It complements the earlier whole-cluster simulations.
+
+### Measure the five steps
+
+1. **Find the reference.** Use the HUGS method-1 optical cuts and the colour regression in [hst_recovery.py](../hst_recovery.py). Estimate $G$ for matched and unmatched stars from F606W and F814W. Use $13\le G<19.5$, colour between 0.25 and 1.8, and Hubble membership at least 90% for the dynamical experiment. Drop the membership requirement for the survey benchmarks, leaving 3,223 stars.
+2. **Match each telescope's positions.** The [ESA query](selection/central_dr4.adql) covers 108″ without a magnitude cut. Propagate DR4 positions back to 2015.0, using zero displacement if the corresponding motion is missing. Align with bright stars. Require each star to be the other's nearest match within 0.12″. Changing this to 0.08″ or 0.18″ gives 2,865 or 2,900 matches and the same 1,274 final members. Shifting the reference by 2″ in four directions gives an average 1.13% match rate at 0.12″. This diagnoses coincidences without assigning a false-match probability to each star.
+3. **Apply brightness and motion requirements.** Require the same Gaia counterpart in the restricted field with $G\le19.5$. Require both motions, a valid covariance, $0<e_\alpha,e_\delta<0.20$ mas/yr and RUWE below 1.4.
+4. **Separate a missing probability from a low one.** Use a unique probable DR4 to DR3 link and a finite [Vasiliev & Baumgardt membership estimate](https://zenodo.org/records/4891252), then require $P\ge0.90$. An absent link can reflect an earlier catalogue omission, ambiguity or absent published membership.
+
+### Three external checks
+
+**Pairs.** Measure separation $\rho$ in arcseconds to the nearest brighter eligible optical neighbour within 2″. Include possible nonmembers. Let $\Delta G$ be the target magnitude minus the neighbour magnitude. [Ziegler et al., equations 1 and 2](https://arxiv.org/pdf/2612.17811#page=3) give
+
+$$
+a=0.184+(\Delta m/6.35)^{3.27},\qquad
+P_{\rm pair}=\frac{0.96}{1+(a/\rho)^{8.7}}.
+$$
+
+At $\rho=a$ the probability is **0.48**, half the maximum. We approximate red-filter contrast with $\Delta G$ and restrict the comparison to contrasts up to five magnitudes and a matched brighter neighbour. A projected neighbour need not be physically bound. At 0.2–0.3″ we find 17/31 (55%, approximate 95% Wilson interval 38–71%) against 86% predicted. At 1–2″ we find 942/986 (96%) against 96%. Only 22 of the 1,538 pairs have a brighter star at $6\le G\le16$. The calibration sample, filters and local crowding differ. [Pair measurements](selection/pairs.csv) include that small subset.
+
+**DR3.** We computed $M_{10}$ as the median $G$ of DR3 sources with at most ten matched astrometric transits in each ring. At 0–24″, 24–48″ and 48–90″ we obtained 19.25, 19.40 and 19.86. The [Cantat-Gaudin et al. model, §3.2](https://arxiv.org/pdf/2208.09335) predicts
+
+$$
+C_3(G)=1-\left[1+\exp\left(-2(G-G_0)/w\right)\right]^{-s}.
+$$
+
+The midpoint parameter $G_0$, width $w$ and shape $s$ follow the [GaiaUnlimited coefficients](https://github.com/gaia-unlimited/gaiaunlimited/blob/main/src/gaiaunlimited/selectionfunctions/surveyTCG.py). Our annuli replace the usual sky pixels. The [DR3 and DR4 comparison](selection/releases.csv) gives 2,871 expected DR3 entries, 2,752 DR3 matches and 2,995 DR4 matches among 3,223 optical stars. For $19\le G<19.5$ inside 24″ the corresponding numbers are 60, 58 and 97 out of 118. These are catalogue matches before assessing motion quality.
+
+**DR4.** We repeated the Gaia team's [§3.5, Figure 6](https://arxiv.org/pdf/2612.02792#page=6) source cuts, requiring more than one G-band observation and excluding entries from the dedicated crowded-field processing. Our ring densities of 2.6–3.6 million entries per square degree lie in the paper's high-density range. The published curve pools multiple fields. We get 97/118 from HUGS and 84/103 from our separate quality-screened HACKS list for $19\le G<19.5$ inside 24″, both about 82%. HACKS uses its own colour calibration and positions at 2010.1. For that match we use the median Gaia motion for missing components. These [local recovery rates](selection/validation.csv) depend on Hubble quality screens, magnitude estimates and footprint. A single pooled completeness curve cannot be applied to our final motion sample.
+
+### Fit probabilities and test them on withheld sky sectors
+
+Let $x$ denote the measured scene. For each stage $k$ we fit only stars that passed the preceding stages. With $p_k$ the conditional probability and $y_k$ the observed pass indicator, use
+
+$$
+p_k=\frac{1}{1+\exp[-(b_k+x^T a_k+c_k u)]},\qquad
+P_{\rm final}=\prod_{k=1}^5 p_k.
+$$
+
+The [design](selection/calibrate.py) includes twelve radius–brightness cells with boundaries 0, 24, 48, 90″ and magnitudes 13, 17, 18, 19, 19.5. We add continuous brightness and radius, a slope change at 19, neighbour count, separation bands, smooth distance and contrast terms and the deficit $1-P_{\rm pair}/0.96$. Contrast is capped at five. With no brighter neighbour within 2″, the deficit and distance-decaying terms vanish. Applying the pair formula again as a random cut would double-count crowding.
+
+We maximise $\sum_i[y_i\ln p_i+(1-y_i)\ln(1-p_i)]-(\lVert a_k\rVert^2+c_k^2)/2$. The penalty limits extreme coefficients in small groups. The intercept is unpenalised. Only the last two steps use the speed variable
+
+$$
+u=\ln[1+\mathbf v^T(25I+C)^{-1}\mathbf v].
+$$
+
+Here $\mathbf v$ is the measured two-component sky velocity relative to the cluster, in km/s. $C$ is its quoted error covariance in squared km/s. The 25 is a reference variance of $(5\,\mathrm{km/s})^2$. The [fitted slopes](selection/coefficients.csv) are −0.255 for a link and −0.336 for passing membership given a link. At fixed scene, increasing $u$ by one multiplies the corresponding odds by 0.775 and 0.715.
+
+In [five withheld sectors](selection/held_out.csv), smaller mean negative log probability of the observed outcome is better. Each stage is evaluated among the actual survivors of the preceding steps. The optical calibration and field alignment are shared across sectors.
+
+| Step | Brightness and radius | Add neighbours | Add measured speed |
+|---|---:|---:|---:|
+| Gaia match | 0.214 | 0.190 | 0.190 |
+| Brightness limit | 0.040 | 0.039 | 0.039 |
+| Motion quality | 0.638 | 0.610 | 0.610 |
+| Membership available | 0.386 | 0.286 | 0.285 |
+| Membership passes | 0.275 | 0.266 | 0.265 |
+
+We added the separation bands after inspecting errors in the smooth fit. At 1–2″ the predicted number with good motions improved from 477 to 524, with 524 observed. The [sector checks by separation](selection/held_out_separation.csv) helped develop the model, so the measured improvements may be optimistic.
+
+**Does fast mean physically fast?** On the same 1,509 stars with HACKS measurements we refit a single probability for surviving both membership steps. The speed coefficient is −0.285 with Gaia and −0.069 with Hubble. The middle 95% of 400 star resamples spans −0.476 to −0.092 and −0.349 to +0.218 respectively. The Hubble comparison uses its quoted errors with zero assumed cross-correlation. This [comparison](selection/independent_speed.csv) allows a selection effect tied to the Gaia measurement itself. The resampling omits spatially shared errors.
+
+### Simulate and refit
+
+We condition on the positions, brightness groups and neighbours of the 3,070 Hubble candidates. Each simulated star draws a depth and velocity from the multimass equilibrium. It draws an error ellipse and spectroscopic availability from the 1,619 stars passing motion quality within the same radius–brightness cell. We add the full earlier excess variance, averaging its two calibration folds. The mock treats all reference stars as members and samples individual outcomes independently given their scene. It cannot reproduce every correlation from a shared blend, a Hubble omission or a falsely linked source.
+
+The [paired simulations](selection/simulate.py) use identical random draws in each pair. We refit the last two probabilities with speed omitted for the comparison. The main test fits projected Gaussian variances at eight central mass fractions, optimising stellar mass and the share of additional noise. For each selection rule, 1,000 zero-mass mocks set the 95th percentile of $T=2[\ell_{\rm best}-\ell(0)]$. We take the higher neighbouring order statistic. Another 500 trials at each of three masses test recovery. These [thresholds](selection/detection.csv) are 2.333 without speed and 1.899 with speed. At the latter common cutoff 41 of 500 detections at 907 solar masses were lost and nine gained. The [paired difference](selection/paired.csv) is −6.4 percentage points, with a 95% resampling range of −9.2 to −3.8 holding the cutoff fixed. This excludes uncertainty in the fitted selection probabilities.
+
+The mock counts average 1,270 survivors for zero mass, compared with 1,274 real stars. All twelve [cell counts](selection/counts.csv) and four [separation counts](selection/neighbour_counts.csv) fall in their simulated middle 95% ranges. These are consistency checks on the fitted sample. For the real [working statistic](selection/working_test.json), 144 of 1,000 simulations with no black hole were at least as extreme.
+
+In a separate [velocity refit](selection/real_profile.csv) we allow explicitly for the preference against large measured speeds. Write $f(v\mid x)$ for the predicted velocity density after adding measurement noise. At fixed scene and error ellipse let $S(v)=p_4(v)p_5(v)$. Bayes' rule gives the selected member density
+
+$$
+f(v\mid x,\mathrm{selected})=
+\frac{S(v) f(v\mid x)}{\int S(w) f(w\mid x)\,d^2 w}.
+$$
+
+The first three probabilities cancel under our assumption that they are speed-independent at fixed scene. The remaining two act on noisy motions. We keep the broad outlier fraction at 2% **among selected stars**. The [numerical check](selection/numerics.json) doubles the integration order and compares with 50,000 random draws for each of 40 error ellipses. The maximum change in profile loss is below $10^{-8}$. The best central fraction remains 0.5% when both speed coefficients are scaled by 0, 0.5, 1 or 1.5. This corrected likelihood has its own score, so we do not apply the original simulation threshold to it.
+
+### Repeat the calculation
+
+From the repository root, supply the HUGS file location. The three comparison fields, queries and checksums are included. To refresh them from ESA, run [central_fields.py](selection/central_fields.py) separately. The full trial table is [trials.csv](selection/trials.csv). Rows with zero injected mass and repetition numbers 500–1499 calibrate the test.
+
+```powershell
+$hugs = "$env:TEMP/ngc3201-hugs1.txt"
+$sel = "multimass/black_hole/selection"
+$env:OPENBLAS_NUM_THREADS = "1"
+python multimass/get_hugs.py $hugs
+python "$sel/measure.py" $hugs
+python "$sel/calibrate.py" $hugs
+python "$sel/benchmark.py" $hugs
+python "$sel/simulate.py" $hugs
+python "$sel/refit.py" $hugs
+python "$sel/checks.py" $hugs
+python "$sel/plot.py"
+```
+
 ## Detection, confidence and coverage
 
 **Central mass recovery.** At each $q$ take the highest working log likelihood over the tested stellar masses and, in the noise-aware analysis, over 0%, 50% or 100% of the measured excess variance. The narrow central experiment fixes distance at 4.74 kpc, angular half-mass radius at 5.97 arcmin, the published centre and the reference bulk motion. Its true injected stellar mass is 181,472 solar masses.

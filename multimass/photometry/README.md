@@ -2,6 +2,8 @@
 
 **Yes, over the range that Hubble sampled.** Using published counts corrected for missed stars, the inner field has about **61 heavier stars per 100 lighter stars**. In the two outer fields the number falls to **31 per 100**. Crowding makes the inner contrast look stronger in uncorrected images.
 
+**Which telescope does this test?** The artificial stars measure losses in our Hubble image analysis. For Gaia we separately matched real Hubble stars to DR4. Of 313 faint Hubble candidates inside 24″, 274 have matches and 81 reach the motion fit. The [Gaia recovery measurements](../black_hole/selection/stages.csv) apply only to stars already visible to Hubble.
+
 The other important result concerns the stars whose motions we modelled. The typical mass of a star in the “faint” motion sample is about **0.74–0.75 solar masses**. The earlier four-population model assigned it **0.65**. That difference matters for how much faster we expect the fainter stars to move.
 
 [Methods, data and reproduction](METHODS.md) · [Earlier central-mass experiment](../black_hole/nested/README.md)

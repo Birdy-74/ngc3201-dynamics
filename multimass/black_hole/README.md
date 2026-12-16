@@ -6,6 +6,32 @@
 
 The full Gaia fit uses 12,431 stars, including 494 with line-of-sight velocities. The central experiments use the 1,533 selected stars within 1.5 arcmin and with Gaia magnitude G between 13 and 19.5. Only 49 of these have a line-of-sight velocity, and only five lie within 0.1 arcmin of the adopted centre.
 
+## Could the sample hide a black hole?
+
+A fast-moving star can carry evidence of a central mass. If the membership procedure rejects fast stars more often, that evidence becomes harder to see. We tested this on the **1,274 stars shared by the Hubble reference and selected Gaia samples**. This smaller sample has 19 line-of-sight velocities. The earlier central Gaia analysis used 1,533 stars because it did not require a Hubble reference match.
+
+We found that stars with faster **Gaia-measured** motions were less likely to survive. We could also measure the speed with Hubble for 1,509 of the 1,619 stars with usable Gaia motions. On those same stars, the relationship was weaker and uncertain with Hubble speeds. Measurement problems can make a star appear fast and make a match unreliable. We cannot infer that the missing stars really move faster.
+
+For the simulations we kept the 3,070 Hubble positions and their neighbours fixed. We drew a new depth and velocity for each star, added correlated measurement errors and applied the five cuts. Each simulated cluster went through two versions of the last two steps, one with and one without a dependence on measured speed. The two versions shared the same stars, errors and random draws.
+
+| Central mass inserted | Speed omitted | Speed included |
+|---|---:|---:|
+| Zero, so any detection is false | 21/500 | 20/500 |
+| 907 solar masses | 166/500 | 162/500 |
+| 1,815 solar masses | 436/500 | 425/500 |
+
+Each column uses its own detection threshold calibrated on another 1,000 simulations with zero central mass. This gives both tests the same target false-alarm rate of 5%. Counting the paired versions gives 5,000 fits. **The test missed about two thirds of the 907-solar-mass holes** when speed affected selection.
+
+What if we keep the decision rule fixed? At the speed-dependent threshold, detections of the 907-solar-mass hole fell from 194 to 162. False alarms also fell, from 29 to 20. This explains why the difference is smaller after recalibrating each threshold.
+
+![Paired simulations and the central mass fit with and without correcting for motion selection](selection/mass_test.png)
+
+**Real stars.** The test statistic is $T=2[\ell_{\rm best}-\ell(0)]$, where the same fitting procedure is used on real and simulated stars. We obtained $T=0.616$. Of the 1,000 zero-hole simulations with speed-dependent selection, 144 scored at least as high. The simulated tail probability is $(144+1)/(1000+1)=0.145$. **The data do not establish a detection.** This probability describes results under one zero-hole model.
+
+**A separate check.** We also corrected the velocity likelihood explicitly for preferential loss of fast measurements. The best tested ratio $M_\bullet/M_\star$ stayed at 0.5%. The corresponding mass moved from 574 to 604 solar masses as the fitted stellar mass changed. Zero remained close in score. The two curves on the right show how little this changed the preference. The simulated threshold above applies only to the original statistic.
+
+These simulations test our survey procedure on one arrangement of stars and one family of cluster models. They use the earlier bright and faint mass assignments. They cannot recover Hubble's missing stars, determine whether an unseen central mass is compact or extended, or set a general upper limit.
+
 ## Could central measurement errors imitate a black hole?
 
 The observed variance is modelled as $\sigma_{\rm obs}^2=\sigma_{\rm stars}^2+e_i^2+\lambda V_{\rm excess}$ per component. Here $e_i$ is the quoted error, $V_{\rm excess}$ comes from comparing matched stars and $\lambda$ is the fraction assigned to Gaia. If the last term is missing, the fit can raise the mass to explain the extra spread.

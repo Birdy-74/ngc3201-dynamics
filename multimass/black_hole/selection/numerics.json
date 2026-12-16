@@ -1,0 +1,8 @@
+{
+  "stars": 1274,
+  "rv": 19,
+  "max_change_double_order": 5.602487362921238e-10,
+  "mc_draws": 50000,
+  "mc_stars": 40,
+  "max_abs_mc_z": 2.849260070910626
+}

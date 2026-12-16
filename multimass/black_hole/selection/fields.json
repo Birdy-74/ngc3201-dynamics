@@ -1,0 +1,14 @@
+{
+  "3": {
+    "rows": 5613,
+    "sha256_uncompressed": "5653239729bf6917764df962ff4f4534b9b60b054c57e84cd470e1ffa5907116"
+  },
+  "4": {
+    "rows": 7443,
+    "sha256_uncompressed": "4f9ae49973f0796d00e762aadf84d134859f763bfbc81bae89412d5a17983bba"
+  },
+  "validation": {
+    "rows": 7382,
+    "sha256_uncompressed": "b6979270f62d3a9453ed4b444a4bb464022da51ba973bc346ff4614ab86eb879"
+  }
+}

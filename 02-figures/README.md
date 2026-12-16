@@ -6,6 +6,16 @@
 
 Each caption explains what to compare. Angles are measured from the cluster centre. One arcminute equals 60 arcseconds.
 
+## Selection in the central field
+
+On the left, the fainter star in a pair can be harder to recover than the published model suggests. On the right, even a successful match often fails later motion and membership checks.
+
+![Recovery of neighbours](../multimass/black_hole/selection/recovery.png)
+
+Each simulated survey has its own decision threshold. The two real-data curves on the right show the effect of accounting for measured speed in the likelihood.
+
+![Central mass tests](../multimass/black_hole/selection/mass_test.png)
+
 ## Stellar masses and crowding
 
 ### Mass scale

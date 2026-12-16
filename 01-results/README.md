@@ -10,6 +10,10 @@
 
 ![Recovery test](../multimass/photometry/recovery.png)
 
+**Gaia selection matters.** Only 81 of 313 faint candidates inside 24″ enter our motion sample. In 1,000 zero-hole simulations with the measured selection, 144 gave a signal at least as strong as the real 1,274-star comparison. The result remains compatible with no central black hole.
+
+![Central mass and selection](../multimass/black_hole/selection/mass_test.png)
+
 ## Evidence by question
 
 | Question | Read first | Follow the evidence |
